@@ -1,6 +1,6 @@
 # 墨伴字体仓库
 
-供「墨伴」App 与 Web 阅读页使用的字体索引仓库，收录 88 款开源 / 免费商用中文字体。
+供「墨伴」App 与 Web 阅读页使用的字体索引仓库，收录 99 款开源 / 免费商用中文字体。
 
 > 一键导入：[在墨伴中打开字体仓库](https://jason-wam.github.io/ReadFonts/)（手机端点击后自动把本仓库索引载入 App）
 
@@ -25,10 +25,10 @@
 
 ## 字体索引
 
-按字形风格分组，共 88 款。
+按字形风格分组，共 99 款。
 
 
-### 宋体（19 款）
+### 宋体（25 款）
 
 | # | 字体 | 格式 | 解压后大小 | 授权 | 预览 |
 | --- | --- | --- | --- | --- | --- |
@@ -51,100 +51,111 @@
 | 17 | 猫啃臻雅宋 | ttf | 14.3 MB | OFL | [查看](preview/icon_free_maokenzhenyasong.png) |
 | 18 | 飞花宋体 | ttf | 11.7 MB | 免费商用（作者声明） | [查看](preview/icon_free_flyflowersong_regular.png) |
 | 19 | 方正书宋 | ttf | 2.9 MB | 免费商用（方正声明） | [查看](preview/icon_free_fzssjw_gb1_0.png) |
+| 20 | 繁梅明体 | ttf | 5.4 MB | 0BSD（免费商用） | [查看](preview/icon_free_fanmeiming_regular.png) |
+| 21 | 霞鹜铭心宋 | ttf | 10.6 MB | IPA（免费商用） | [查看](preview/icon_free_lxgwheartserif_regular.png) |
+| 22 | 霞鹜铭心宋 CL | ttf | 8.8 MB | IPA（免费商用） | [查看](preview/icon_free_lxgwheartserifcl_regular.png) |
+| 23 | 霞鹜铭心宋 MN | ttf | 8.7 MB | IPA（免费商用） | [查看](preview/icon_free_lxgwheartserifmn_regular.png) |
+| 24 | 霞鹜致宋 CL | ttf | 8.4 MB | IPA（免费商用） | [查看](preview/icon_free_lxgwzhisongcl_regular.png) |
+| 25 | 霞鹜致宋 MN | ttf | 8.4 MB | IPA（免费商用） | [查看](preview/icon_free_lxgwzhisongmn_regular.png) |
 
 ### 仿宋（3 款）
 
 | # | 字体 | 格式 | 解压后大小 | 授权 | 预览 |
 | --- | --- | --- | --- | --- | --- |
-| 20 | 朱雀仿宋 | ttf | 4.6 MB | OFL | [查看](preview/icon_free_zhuquefangsong_regular.png) |
-| 21 | 寒蝉活仿宋 | ttf | 19.2 MB | OFL | [查看](preview/icon_reader_hanchanhuosongti.png) |
-| 22 | 方正仿宋 | ttf | 3.6 MB | 免费商用（方正声明） | [查看](preview/icon_free_fzfsjw_gb1_0.png) |
+| 26 | 朱雀仿宋 | ttf | 4.6 MB | OFL | [查看](preview/icon_free_zhuquefangsong_regular.png) |
+| 27 | 寒蝉活仿宋 | ttf | 19.2 MB | OFL | [查看](preview/icon_reader_hanchanhuosongti.png) |
+| 28 | 方正仿宋 | ttf | 3.6 MB | 免费商用（方正声明） | [查看](preview/icon_free_fzfsjw_gb1_0.png) |
 
-### 黑体（21 款）
+### 黑体（22 款）
 
 | # | 字体 | 格式 | 解压后大小 | 授权 | 预览 |
 | --- | --- | --- | --- | --- | --- |
-| 23 | 思源黑体 | ttf | 14.5 MB | OFL | [查看](preview/icon_reader_siyuanheiti.png) |
-| 24 | 小米 MiSans | ttf | 7.6 MB | 免费商用（小米声明） | [查看](preview/icon_free_misans_regular.png) |
-| 25 | 小米 MiSans 粗体 | ttf | 7.4 MB | 免费商用（小米声明） | [查看](preview/icon_free_misans_bold.png) |
-| 26 | 阿里巴巴普惠体 | ttf | 9.3 MB | 免费商用（阿里声明） | [查看](preview/icon_free_alibabapuhuiti_regular.png) |
-| 27 | 阿里巴巴普惠体 粗体 | ttf | 8.9 MB | 免费商用（阿里声明） | [查看](preview/icon_free_alibabapuhuiti_bold.png) |
-| 28 | OPPO 黑体 | ttf | 9.7 MB | 免费商用（OPPO 声明） | [查看](preview/icon_free_opposans_r.png) |
-| 29 | OPPO 黑体 粗体 | ttf | 9.4 MB | 免费商用（OPPO 声明） | [查看](preview/icon_free_opposans_b.png) |
-| 30 | 未来荧黑 | otf | 8.8 MB | OFL | [查看](preview/icon_free_glowsanssc_normal_regular.png) |
-| 31 | 台北黑体 | ttf | 19.7 MB | OFL | [查看](preview/icon_free_taipeisanstcbeta_regular.png) |
-| 32 | 源石黑体 | ttf | 13.9 MB | OFL | [查看](preview/icon_free_gensekigothictw_regular_ttf.png) |
-| 33 | 霞鹜晰黑 | ttf | 4.2 MB | IPA（免费商用） | [查看](preview/icon_free_lxgwcleargothic.png) |
-| 34 | 霞鹜新晰黑 | ttf | 2.4 MB | IPA（免费商用） | [查看](preview/icon_free_lxgwnewcleargothic_regular.png) |
-| 35 | 霞鹜尚智黑 | ttf | 2.1 MB | IPA（免费商用） | [查看](preview/icon_free_lxgwfasmartgothic.png) |
-| 36 | 霞鹜 975 黑体 | ttf | 8.3 MB | Apache 2.0 | [查看](preview/icon_free_lxgw975gothicsc_400w.png) |
-| 37 | 霞鹜 975 朦胧黑体 | ttf | 18.6 MB | Apache 2.0 | [查看](preview/icon_free_lxgw975hazygosc_400w.png) |
-| 38 | 霞鹜漫黑 | ttf | 1.9 MB | OFL | [查看](preview/icon_free_lxgwmarkergothic.png) |
-| 39 | 狮尾快剪黑体 | ttf | 10.4 MB | OFL | [查看](preview/icon_free_sweishearsanscjksc_regular.png) |
-| 40 | 杨任东竹石体 | ttf | 4.1 MB | 免费商用（作者声明） | [查看](preview/icon_free_yrdzst_regular.png) |
-| 41 | 三极素纤 | ttf | 4.0 MB | 免费商用（作者声明） | [查看](preview/icon_free_sjsuqian_regular.png) |
-| 42 | 方正黑体 | ttf | 3.0 MB | 免费商用（方正声明） | [查看](preview/icon_free_fzhtjw_gb1_0.png) |
-| 43 | 火星文黑体 | ttf | 10.2 MB | OFL | [查看](preview/icon_free_huoxingwenhei_regular.png) |
+| 29 | 思源黑体 | ttf | 14.5 MB | OFL | [查看](preview/icon_reader_siyuanheiti.png) |
+| 30 | 小米 MiSans | ttf | 7.6 MB | 免费商用（小米声明） | [查看](preview/icon_free_misans_regular.png) |
+| 31 | 小米 MiSans 粗体 | ttf | 7.4 MB | 免费商用（小米声明） | [查看](preview/icon_free_misans_bold.png) |
+| 32 | 阿里巴巴普惠体 | ttf | 9.3 MB | 免费商用（阿里声明） | [查看](preview/icon_free_alibabapuhuiti_regular.png) |
+| 33 | 阿里巴巴普惠体 粗体 | ttf | 8.9 MB | 免费商用（阿里声明） | [查看](preview/icon_free_alibabapuhuiti_bold.png) |
+| 34 | OPPO 黑体 | ttf | 9.7 MB | 免费商用（OPPO 声明） | [查看](preview/icon_free_opposans_r.png) |
+| 35 | OPPO 黑体 粗体 | ttf | 9.4 MB | 免费商用（OPPO 声明） | [查看](preview/icon_free_opposans_b.png) |
+| 36 | 未来荧黑 | otf | 8.8 MB | OFL | [查看](preview/icon_free_glowsanssc_normal_regular.png) |
+| 37 | 台北黑体 | ttf | 19.7 MB | OFL | [查看](preview/icon_free_taipeisanstcbeta_regular.png) |
+| 38 | 源石黑体 | ttf | 13.9 MB | OFL | [查看](preview/icon_free_gensekigothictw_regular_ttf.png) |
+| 39 | 霞鹜晰黑 | ttf | 4.2 MB | IPA（免费商用） | [查看](preview/icon_free_lxgwcleargothic.png) |
+| 40 | 霞鹜新晰黑 | ttf | 2.4 MB | IPA（免费商用） | [查看](preview/icon_free_lxgwnewcleargothic_regular.png) |
+| 41 | 霞鹜尚智黑 | ttf | 2.1 MB | IPA（免费商用） | [查看](preview/icon_free_lxgwfasmartgothic.png) |
+| 42 | 霞鹜 975 黑体 | ttf | 8.3 MB | Apache 2.0 | [查看](preview/icon_free_lxgw975gothicsc_400w.png) |
+| 43 | 霞鹜 975 朦胧黑体 | ttf | 18.6 MB | Apache 2.0 | [查看](preview/icon_free_lxgw975hazygosc_400w.png) |
+| 44 | 霞鹜漫黑 | ttf | 1.9 MB | OFL | [查看](preview/icon_free_lxgwmarkergothic.png) |
+| 45 | 狮尾快剪黑体 | ttf | 10.4 MB | OFL | [查看](preview/icon_free_sweishearsanscjksc_regular.png) |
+| 46 | 杨任东竹石体 | ttf | 4.1 MB | 免费商用（作者声明） | [查看](preview/icon_free_yrdzst_regular.png) |
+| 47 | 三极素纤 | ttf | 4.0 MB | 免费商用（作者声明） | [查看](preview/icon_free_sjsuqian_regular.png) |
+| 48 | 方正黑体 | ttf | 3.0 MB | 免费商用（方正声明） | [查看](preview/icon_free_fzhtjw_gb1_0.png) |
+| 49 | 火星文黑体 | ttf | 10.2 MB | OFL | [查看](preview/icon_free_huoxingwenhei_regular.png) |
+| 50 | 繁梅黑体 | ttf | 4.1 MB | 0BSD（免费商用） | [查看](preview/icon_free_fanmeihei_regular.png) |
 
 ### 圆体（8 款）
 
 | # | 字体 | 格式 | 解压后大小 | 授权 | 预览 |
 | --- | --- | --- | --- | --- | --- |
-| 44 | 江城圆体 | ttf | 14.5 MB | OFL | [查看](preview/icon_free_jiangchengyuanti400w.png) |
-| 45 | 975 圆体 | ttf | 17.4 MB | OFL | [查看](preview/icon_free_975marusc_regular.png) |
-| 46 | 源泉圆体 | ttf | 13.5 MB | OFL | [查看](preview/icon_free_gensenmarugothictw_regular_ttf.png) |
-| 47 | 猫啃糖圆体 | ttf | 2.3 MB | OFL | [查看](preview/icon_free_maokentangyuan_beta.png) |
-| 48 | 小杉圆体 | ttf | 2.4 MB | Apache 2.0 | [查看](preview/icon_free_motoyalmaru_w3_90ms_rksj_h.png) |
-| 49 | 荆南麦圆体 | ttf | 2.8 MB | 免费商用（作者声明） | [查看](preview/icon_free_kingnammaiyuanbeta.png) |
-| 50 | 苦累蛙圆体 | ttf | 6.0 MB | OFL | [查看](preview/icon_free_kurewagothiccjktc_regular.png) |
-| 51 | jf 开源粉圆 | ttf | 7.0 MB | OFL | [查看](preview/icon_free_jf_openhuninn_1_0.png) |
+| 51 | 江城圆体 | ttf | 14.5 MB | OFL | [查看](preview/icon_free_jiangchengyuanti400w.png) |
+| 52 | 975 圆体 | ttf | 17.4 MB | OFL | [查看](preview/icon_free_975marusc_regular.png) |
+| 53 | 源泉圆体 | ttf | 13.5 MB | OFL | [查看](preview/icon_free_gensenmarugothictw_regular_ttf.png) |
+| 54 | 猫啃糖圆体 | ttf | 2.3 MB | OFL | [查看](preview/icon_free_maokentangyuan_beta.png) |
+| 55 | 小杉圆体 | ttf | 2.4 MB | Apache 2.0 | [查看](preview/icon_free_motoyalmaru_w3_90ms_rksj_h.png) |
+| 56 | 荆南麦圆体 | ttf | 2.8 MB | 免费商用（作者声明） | [查看](preview/icon_free_kingnammaiyuanbeta.png) |
+| 57 | 苦累蛙圆体 | ttf | 6.0 MB | OFL | [查看](preview/icon_free_kurewagothiccjktc_regular.png) |
+| 58 | jf 开源粉圆 | ttf | 7.0 MB | OFL | [查看](preview/icon_free_jf_openhuninn_1_0.png) |
 
-### 楷体（24 款）
+### 楷体（28 款）
 
 | # | 字体 | 格式 | 解压后大小 | 授权 | 预览 |
 | --- | --- | --- | --- | --- | --- |
-| 52 | 霞鹜文楷 | ttf | 14.3 MB | OFL | [查看](preview/icon_free_lxgwwenkai_regular.png) |
-| 53 | 霞鹜文楷 粗体 | ttf | 14.4 MB | OFL | [查看](preview/icon_free_lxgwwenkai_bold.png) |
-| 54 | 霞鹜文楷 GB 粗体 | ttf | 29.1 MB | OFL | [查看](preview/icon_reader_xiawuwenkai.png) |
-| 55 | 霞鹜文楷 亮体 | ttf | 12.9 MB | OFL | [查看](preview/icon_free_lxgw_bright_regular.png) |
-| 56 | 霞鹜文楷 亮体 中黑 | ttf | 12.7 MB | OFL | [查看](preview/icon_free_lxgw_bright_medium.png) |
-| 57 | 月星楷 | ttf | 16.2 MB | OFL | [查看](preview/icon_free_moonstarskai_regular.png) |
-| 58 | 月星楷 粗体 | ttf | 16.2 MB | OFL | [查看](preview/icon_free_moonstarskai_bold.png) |
-| 59 | 玄冬楷书 | otf | 7.8 MB | OFL | [查看](preview/icon_free_xuandongkaishu.png) |
-| 60 | 悠哉字体 | ttf | 14.9 MB | OFL | [查看](preview/icon_free_yozai_regular.png) |
-| 61 | 悠哉字体 中黑 | ttf | 14.5 MB | OFL | [查看](preview/icon_free_yozai_medium.png) |
-| 62 | 寒蝉正楷体 | ttf | 33.4 MB | 政府开放资料授权 | [查看](preview/icon_reader_hanchanzhengkaiti.png) |
-| 63 | 汇文正楷 | ttf | 13.8 MB | 免费商用（作者声明） | [查看](preview/icon_reader_huiwenzhengkai.png) |
-| 64 | 全字库正楷体 | ttf | 31.6 MB | 政府开放资料授权 | [查看](preview/icon_free_tw_kai.png) |
-| 65 | 教育部标准楷书 | ttf | 15.1 MB | 政府开放资料授权 | [查看](preview/icon_free_tw_moe_std_kai.png) |
-| 66 | 自由香港楷书 | ttf | 6.1 MB | 免费商用（作者声明） | [查看](preview/icon_free_free_hk_kai_4700.png) |
-| 67 | 风楷 | ttf | 35.2 MB | 免费商用（作者声明） | [查看](preview/icon_free_fengkai_regular.png) |
-| 68 | 演示夏行楷 | ttf | 9.6 MB | 免费商用（字由） | [查看](preview/icon_free_slidexiaxing_regular.png) |
-| 69 | 演示春风楷 | ttf | 9.2 MB | 免费商用（字由） | [查看](preview/icon_free_slidechunfeng_regular.png) |
-| 70 | 演示秋鸿楷 | ttf | 14.2 MB | 免费商用（字由） | [查看](preview/icon_free_slideqiuhong_regular.png) |
-| 71 | 演示悠然小楷 | ttf | 12.1 MB | 免费商用（字由） | [查看](preview/icon_free_slideyouran_regular.png) |
-| 72 | 三极行楷 | ttf | 7.0 MB | 免费商用（作者声明） | [查看](preview/icon_free_sjxingkai_c_regular.png) |
-| 73 | 谦度手写楷体 | ttf | 2.2 MB | 免费商用（作者声明） | [查看](preview/icon_free_qiandok_ws.png) |
-| 74 | 澳声通拼音文楷 | ttf | 9.9 MB | OFL | [查看](preview/icon_free_toneoz_pinyin_wenkai_regular.png) |
-| 75 | 方正楷体 | ttf | 3.7 MB | 免费商用（方正声明） | [查看](preview/icon_free_fzktjw_gb1_0.png) |
+| 59 | 霞鹜文楷 | ttf | 14.3 MB | OFL | [查看](preview/icon_free_lxgwwenkai_regular.png) |
+| 60 | 霞鹜文楷 粗体 | ttf | 14.4 MB | OFL | [查看](preview/icon_free_lxgwwenkai_bold.png) |
+| 61 | 霞鹜文楷 GB 粗体 | ttf | 29.1 MB | OFL | [查看](preview/icon_reader_xiawuwenkai.png) |
+| 62 | 霞鹜文楷 亮体 | ttf | 12.9 MB | OFL | [查看](preview/icon_free_lxgw_bright_regular.png) |
+| 63 | 霞鹜文楷 亮体 中黑 | ttf | 12.7 MB | OFL | [查看](preview/icon_free_lxgw_bright_medium.png) |
+| 64 | 月星楷 | ttf | 16.2 MB | OFL | [查看](preview/icon_free_moonstarskai_regular.png) |
+| 65 | 月星楷 粗体 | ttf | 16.2 MB | OFL | [查看](preview/icon_free_moonstarskai_bold.png) |
+| 66 | 玄冬楷书 | otf | 7.8 MB | OFL | [查看](preview/icon_free_xuandongkaishu.png) |
+| 67 | 悠哉字体 | ttf | 14.9 MB | OFL | [查看](preview/icon_free_yozai_regular.png) |
+| 68 | 悠哉字体 中黑 | ttf | 14.5 MB | OFL | [查看](preview/icon_free_yozai_medium.png) |
+| 69 | 寒蝉正楷体 | ttf | 33.4 MB | 政府开放资料授权 | [查看](preview/icon_reader_hanchanzhengkaiti.png) |
+| 70 | 汇文正楷 | ttf | 13.8 MB | 免费商用（作者声明） | [查看](preview/icon_reader_huiwenzhengkai.png) |
+| 71 | 全字库正楷体 | ttf | 31.6 MB | 政府开放资料授权 | [查看](preview/icon_free_tw_kai.png) |
+| 72 | 教育部标准楷书 | ttf | 15.1 MB | 政府开放资料授权 | [查看](preview/icon_free_tw_moe_std_kai.png) |
+| 73 | 自由香港楷书 | ttf | 6.1 MB | 免费商用（作者声明） | [查看](preview/icon_free_free_hk_kai_4700.png) |
+| 74 | 风楷 | ttf | 35.2 MB | 免费商用（作者声明） | [查看](preview/icon_free_fengkai_regular.png) |
+| 75 | 演示夏行楷 | ttf | 9.6 MB | 免费商用（字由） | [查看](preview/icon_free_slidexiaxing_regular.png) |
+| 76 | 演示春风楷 | ttf | 9.2 MB | 免费商用（字由） | [查看](preview/icon_free_slidechunfeng_regular.png) |
+| 77 | 演示秋鸿楷 | ttf | 14.2 MB | 免费商用（字由） | [查看](preview/icon_free_slideqiuhong_regular.png) |
+| 78 | 演示悠然小楷 | ttf | 12.1 MB | 免费商用（字由） | [查看](preview/icon_free_slideyouran_regular.png) |
+| 79 | 三极行楷 | ttf | 7.0 MB | 免费商用（作者声明） | [查看](preview/icon_free_sjxingkai_c_regular.png) |
+| 80 | 谦度手写楷体 | ttf | 2.2 MB | 免费商用（作者声明） | [查看](preview/icon_free_qiandok_ws.png) |
+| 81 | 澳声通拼音文楷 | ttf | 9.9 MB | OFL | [查看](preview/icon_free_toneoz_pinyin_wenkai_regular.png) |
+| 82 | 方正楷体 | ttf | 3.7 MB | 免费商用（方正声明） | [查看](preview/icon_free_fzktjw_gb1_0.png) |
+| 83 | 霞鹜臻楷 Slab GB | ttf | 16.6 MB | OFL | [查看](preview/icon_free_lxgwzhenkaishlabgb_regular.png) |
+| 84 | 彭蠡文楷 | ttf | 9.6 MB | OFL | [查看](preview/icon_free_pengliwenkai_regular.png) |
+| 85 | 缝合楷 J | ttf | 14.6 MB | OFL | [查看](preview/icon_free_fusionkaij_regular.png) |
+| 86 | 缝合楷 T | ttf | 12.8 MB | OFL | [查看](preview/icon_free_fusionkait_regular.png) |
 
 ### 手写（13 款）
 
 | # | 字体 | 格式 | 解压后大小 | 授权 | 预览 |
 | --- | --- | --- | --- | --- | --- |
-| 76 | 小赖字体 | ttf | 20.8 MB | OFL | [查看](preview/icon_free_xiaolaisc.png) |
-| 77 | 清松手写体 1 | ttf | 6.1 MB | OFL | [查看](preview/icon_free_jasonwriting1.png) |
-| 78 | 清松手写体 2 | ttf | 4.8 MB | OFL | [查看](preview/icon_free_jasonwriting2.png) |
-| 79 | 清松手写体 3 | ttf | 2.9 MB | OFL | [查看](preview/icon_free_jasonhandwriting3.png) |
-| 80 | 清松手写体 4 | ttf | 3.9 MB | OFL | [查看](preview/icon_free_jasonhandwriting4_regular.png) |
-| 81 | 清松手写体 5 | ttf | 4.7 MB | OFL | [查看](preview/icon_free_jasonhandwriting5_regular.png) |
-| 82 | 沐瑶软笔手写体 | ttf | 4.5 MB | 免费商用（作者声明） | [查看](preview/icon_free_muyao_softbrush.png) |
-| 83 | 沐瑶随心手写体 | ttf | 3.4 MB | 免费商用（作者声明） | [查看](preview/icon_free_muyaopleased.png) |
-| 84 | 品如手写体 | ttf | 8.0 MB | 免费商用（作者声明） | [查看](preview/icon_free_pinrushouxieti_regular.png) |
-| 85 | 何某手写 | ttf | 17.0 MB | OFL | [查看](preview/icon_free_nanifont_regular.png) |
-| 86 | 萌神手写体 | ttf | 18.7 MB | 免费商用（作者声明） | [查看](preview/icon_free_mengshen_handwritten_sc.png) |
-| 87 | cjkFonts 手写 4 | ttf | 12.1 MB | 免费商用（作者声明） | [查看](preview/icon_free_cjkfontshandwriting4.png) |
-| 88 | 851 手写杂字体 | ttf | 27.3 MB | 免费商用（作者声明） | [查看](preview/icon_free_851tegakizatsu.png) |
+| 87 | 小赖字体 | ttf | 20.8 MB | OFL | [查看](preview/icon_free_xiaolaisc.png) |
+| 88 | 清松手写体 1 | ttf | 6.1 MB | OFL | [查看](preview/icon_free_jasonwriting1.png) |
+| 89 | 清松手写体 2 | ttf | 4.8 MB | OFL | [查看](preview/icon_free_jasonwriting2.png) |
+| 90 | 清松手写体 3 | ttf | 2.9 MB | OFL | [查看](preview/icon_free_jasonhandwriting3.png) |
+| 91 | 清松手写体 4 | ttf | 3.9 MB | OFL | [查看](preview/icon_free_jasonhandwriting4_regular.png) |
+| 92 | 清松手写体 5 | ttf | 4.7 MB | OFL | [查看](preview/icon_free_jasonhandwriting5_regular.png) |
+| 93 | 沐瑶软笔手写体 | ttf | 4.5 MB | 免费商用（作者声明） | [查看](preview/icon_free_muyao_softbrush.png) |
+| 94 | 沐瑶随心手写体 | ttf | 3.4 MB | 免费商用（作者声明） | [查看](preview/icon_free_muyaopleased.png) |
+| 95 | 品如手写体 | ttf | 8.0 MB | 免费商用（作者声明） | [查看](preview/icon_free_pinrushouxieti_regular.png) |
+| 96 | 何某手写 | ttf | 17.0 MB | OFL | [查看](preview/icon_free_nanifont_regular.png) |
+| 97 | 萌神手写体 | ttf | 18.7 MB | 免费商用（作者声明） | [查看](preview/icon_free_mengshen_handwritten_sc.png) |
+| 98 | cjkFonts 手写 4 | ttf | 12.1 MB | 免费商用（作者声明） | [查看](preview/icon_free_cjkfontshandwriting4.png) |
+| 99 | 851 手写杂字体 | ttf | 27.3 MB | 免费商用（作者声明） | [查看](preview/icon_free_851tegakizatsu.png) |
 
 > 序号对应 `font_index.json` 中的 `index` 字段，完整元数据（PostScript 名、SHA256、大小、授权等）见该文件。
 
@@ -230,6 +241,9 @@ mobanreader://fontrepo?url=https%3A%2F%2Fraw.githubusercontent.com%2FJason-wam%2
 - **寒蝉活仿宋、寒蝉正楷体**：SIL OFL / 政府开放资料授权
 - **小赖字体**：SIL OFL
 - **火星文黑体**：基于 Noto Sans SC 改造并保留原 OFL 授权，来源 [wupengda123/huoxingwen-font](https://github.com/wupengda123/huoxingwen-font)
+- **繁梅黑体 / 繁梅明体**：基于梅系列字体增补，0BSD（公共领域等效许可），来源 [lxgw/Fanmei](https://github.com/lxgw/Fanmei)
+- **霞鹜铭心宋 / 霞鹜致宋**：基于 IPA 系字型的衍生字体，IPA Font License 1.0，来源 [LxgwHeartSerif](https://github.com/lxgw/LxgwHeartSerif)、[LxgwZhiSong](https://github.com/lxgw/LxgwZhiSong)
+- **霞鹜臻楷 Slab GB / 彭蠡文楷 / 缝合楷**：OFL，来源 [LxgwZhenKai](https://github.com/lxgw/LxgwZhenKai)、[Pengli](https://github.com/lxgw/Pengli)、[FusionKai](https://github.com/lxgw/FusionKai)
 
 ## 目录结构
 

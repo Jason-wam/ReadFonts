@@ -419,9 +419,141 @@
       "largeScreenSingleTypeIndex": 19
     },
     {
+      "font": "Fanmei-Ming",
+      "fontName": "繁梅明体",
+      "version": "1.000",
+      "suffix": "ttf",
+      "fileSize": 5683752,
+      "url": "zip/Fanmei-Ming.zip",
+      "previewImageUrl": "preview/icon_free_fanmeiming_regular.png",
+      "postScriptName": "Fanmei-Ming",
+      "baseRegularValue": 1.5,
+      "isRegistered": 1,
+      "Sha256": "701e0a630844dba0886414af2d0cb75d40c0f350021e60020d49b3a161a9eb6d",
+      "fontType": "宋体",
+      "hasTraditionalGlyphs": 1,
+      "license": "0BSD（免费商用）",
+      "zipSize": 2725568,
+      "fontTypeIndex": 1,
+      "index": 20,
+      "singleTypeIndex": 20,
+      "largeScreenIndex": 20,
+      "largeScreenSingleTypeIndex": 20
+    },
+    {
+      "font": "LXGWHeartSerif",
+      "fontName": "霞鹜铭心宋",
+      "version": "1.010",
+      "suffix": "ttf",
+      "fileSize": 11107012,
+      "url": "zip/LXGWHeartSerif.zip",
+      "previewImageUrl": "preview/icon_free_lxgwheartserif_regular.png",
+      "postScriptName": "LXGWHeartSerif",
+      "baseRegularValue": 1.5,
+      "isRegistered": 1,
+      "Sha256": "c31ad15b1b3eee633ff74ac3d7b6440a73be7286a508ad190ffbb54b3cd61c31",
+      "fontType": "宋体",
+      "hasTraditionalGlyphs": 1,
+      "license": "IPA（免费商用）",
+      "zipSize": 6033117,
+      "fontTypeIndex": 1,
+      "index": 21,
+      "singleTypeIndex": 21,
+      "largeScreenIndex": 21,
+      "largeScreenSingleTypeIndex": 21
+    },
+    {
+      "font": "LXGWHeartSerifCL",
+      "fontName": "霞鹜铭心宋 CL",
+      "version": "0.329",
+      "suffix": "ttf",
+      "fileSize": 9208390,
+      "url": "zip/LXGWHeartSerifCL.zip",
+      "previewImageUrl": "preview/icon_free_lxgwheartserifcl_regular.png",
+      "postScriptName": "LXGWHeartSerifCL",
+      "baseRegularValue": 1.5,
+      "isRegistered": 1,
+      "Sha256": "a9d5046959849e0b22288cabe847db0c643e9e4f331032a669cf69c5b59324e1",
+      "fontType": "宋体",
+      "hasTraditionalGlyphs": 1,
+      "license": "IPA（免费商用）",
+      "zipSize": 4993550,
+      "fontTypeIndex": 1,
+      "index": 22,
+      "singleTypeIndex": 22,
+      "largeScreenIndex": 22,
+      "largeScreenSingleTypeIndex": 22
+    },
+    {
+      "font": "LXGWHeartSerifMN",
+      "fontName": "霞鹜铭心宋 MN",
+      "version": "0.329",
+      "suffix": "ttf",
+      "fileSize": 9158684,
+      "url": "zip/LXGWHeartSerifMN.zip",
+      "previewImageUrl": "preview/icon_free_lxgwheartserifmn_regular.png",
+      "postScriptName": "LXGWHeartSerifMN",
+      "baseRegularValue": 1.5,
+      "isRegistered": 1,
+      "Sha256": "05e82824536e9e0e78b1fc608033cc5885a36107148dea60297deddb643f9ea9",
+      "fontType": "宋体",
+      "hasTraditionalGlyphs": 1,
+      "license": "IPA（免费商用）",
+      "zipSize": 4991426,
+      "fontTypeIndex": 1,
+      "index": 23,
+      "singleTypeIndex": 23,
+      "largeScreenIndex": 23,
+      "largeScreenSingleTypeIndex": 23
+    },
+    {
+      "font": "LXGWZhiSongCL",
+      "fontName": "霞鹜致宋 CL",
+      "version": "1.003",
+      "suffix": "ttf",
+      "fileSize": 8780042,
+      "url": "zip/LXGWZhiSongCL.zip",
+      "previewImageUrl": "preview/icon_free_lxgwzhisongcl_regular.png",
+      "postScriptName": "LXGWZhiSongCL",
+      "baseRegularValue": 1.5,
+      "isRegistered": 1,
+      "Sha256": "94e07344c2ca1cdd44a8a78fd93a270444f32dd7ebfc637a87261f3355ddd288",
+      "fontType": "宋体",
+      "hasTraditionalGlyphs": 1,
+      "license": "IPA（免费商用）",
+      "zipSize": 5488929,
+      "fontTypeIndex": 1,
+      "index": 24,
+      "singleTypeIndex": 24,
+      "largeScreenIndex": 24,
+      "largeScreenSingleTypeIndex": 24
+    },
+    {
+      "font": "LXGWZhiSongMN",
+      "fontName": "霞鹜致宋 MN",
+      "version": "1.003",
+      "suffix": "ttf",
+      "fileSize": 8791958,
+      "url": "zip/LXGWZhiSongMN.zip",
+      "previewImageUrl": "preview/icon_free_lxgwzhisongmn_regular.png",
+      "postScriptName": "LXGWZhiSongMN",
+      "baseRegularValue": 1.5,
+      "isRegistered": 1,
+      "Sha256": "573e753a0fb9a0f8d19578472e3f64c4c1834a0f22ed531a44f066c064cb19e8",
+      "fontType": "宋体",
+      "hasTraditionalGlyphs": 1,
+      "license": "IPA（免费商用）",
+      "zipSize": 5504285,
+      "fontTypeIndex": 1,
+      "index": 25,
+      "singleTypeIndex": 25,
+      "largeScreenIndex": 25,
+      "largeScreenSingleTypeIndex": 25
+    },
+    {
       "font": "ZhuqueFangsong-Regular",
       "fontName": "朱雀仿宋",
-      "index": 20,
+      "index": 26,
       "version": "0.108",
       "suffix": "ttf",
       "zipSize": 3240337,
@@ -436,14 +568,14 @@
       "license": "OFL",
       "package": "zqfs",
       "fontTypeIndex": 2,
-      "singleTypeIndex": 20,
-      "largeScreenIndex": 20,
-      "largeScreenSingleTypeIndex": 20
+      "singleTypeIndex": 26,
+      "largeScreenIndex": 26,
+      "largeScreenSingleTypeIndex": 26
     },
     {
       "font": "ChillHuoSong_F_Regular",
       "fontName": "寒蝉活仿宋",
-      "index": 21,
+      "index": 27,
       "version": "0.000",
       "suffix": "ttf",
       "zipSize": 10122602,
@@ -455,9 +587,9 @@
       "Sha256": "e892db096a622000ac9470b577cd5215d46c8166c670430f61babbc91a41e878",
       "fontType": "仿宋",
       "fontTypeIndex": 2,
-      "singleTypeIndex": 21,
-      "largeScreenIndex": 21,
-      "largeScreenSingleTypeIndex": 21,
+      "singleTypeIndex": 27,
+      "largeScreenIndex": 27,
+      "largeScreenSingleTypeIndex": 27,
       "hasTraditionalGlyphs": 1,
       "license": "OFL"
     },
@@ -478,15 +610,15 @@
       "license": "免费商用（方正声明）",
       "zipSize": 2048449,
       "fontTypeIndex": 2,
-      "index": 22,
-      "singleTypeIndex": 22,
-      "largeScreenIndex": 22,
-      "largeScreenSingleTypeIndex": 22
+      "index": 28,
+      "singleTypeIndex": 28,
+      "largeScreenIndex": 28,
+      "largeScreenSingleTypeIndex": 28
     },
     {
       "font": "syht",
       "fontName": "思源黑体",
-      "index": 23,
+      "index": 29,
       "version": "0.000",
       "suffix": "ttf",
       "zipSize": 9492572,
@@ -498,9 +630,9 @@
       "Sha256": "25f2a0fa7dcb83aea1f6dce500587fc2b846addbfda309b1ff3538c549d9b12d",
       "fontType": "黑体",
       "fontTypeIndex": 3,
-      "singleTypeIndex": 23,
-      "largeScreenIndex": 23,
-      "largeScreenSingleTypeIndex": 23,
+      "singleTypeIndex": 29,
+      "largeScreenIndex": 29,
+      "largeScreenSingleTypeIndex": 29,
       "hasTraditionalGlyphs": 1,
       "license": "OFL"
     },
@@ -521,10 +653,10 @@
       "license": "免费商用（小米声明）",
       "zipSize": 5339853,
       "fontTypeIndex": 3,
-      "index": 24,
-      "singleTypeIndex": 24,
-      "largeScreenIndex": 24,
-      "largeScreenSingleTypeIndex": 24
+      "index": 30,
+      "singleTypeIndex": 30,
+      "largeScreenIndex": 30,
+      "largeScreenSingleTypeIndex": 30
     },
     {
       "font": "MiSans-Bold",
@@ -543,10 +675,10 @@
       "license": "免费商用（小米声明）",
       "zipSize": 5367198,
       "fontTypeIndex": 3,
-      "index": 25,
-      "singleTypeIndex": 25,
-      "largeScreenIndex": 25,
-      "largeScreenSingleTypeIndex": 25
+      "index": 31,
+      "singleTypeIndex": 31,
+      "largeScreenIndex": 31,
+      "largeScreenSingleTypeIndex": 31
     },
     {
       "font": "AlibabaPuHuiTi-Regular",
@@ -565,10 +697,10 @@
       "license": "免费商用（阿里声明）",
       "zipSize": 6284261,
       "fontTypeIndex": 3,
-      "index": 26,
-      "singleTypeIndex": 26,
-      "largeScreenIndex": 26,
-      "largeScreenSingleTypeIndex": 26
+      "index": 32,
+      "singleTypeIndex": 32,
+      "largeScreenIndex": 32,
+      "largeScreenSingleTypeIndex": 32
     },
     {
       "font": "AlibabaPuHuiTi-Bold",
@@ -587,10 +719,10 @@
       "license": "免费商用（阿里声明）",
       "zipSize": 6245989,
       "fontTypeIndex": 3,
-      "index": 27,
-      "singleTypeIndex": 27,
-      "largeScreenIndex": 27,
-      "largeScreenSingleTypeIndex": 27
+      "index": 33,
+      "singleTypeIndex": 33,
+      "largeScreenIndex": 33,
+      "largeScreenSingleTypeIndex": 33
     },
     {
       "font": "OPPOSans-R",
@@ -609,10 +741,10 @@
       "license": "免费商用（OPPO 声明）",
       "zipSize": 6731239,
       "fontTypeIndex": 3,
-      "index": 28,
-      "singleTypeIndex": 28,
-      "largeScreenIndex": 28,
-      "largeScreenSingleTypeIndex": 28
+      "index": 34,
+      "singleTypeIndex": 34,
+      "largeScreenIndex": 34,
+      "largeScreenSingleTypeIndex": 34
     },
     {
       "font": "OPPOSans-B",
@@ -631,10 +763,10 @@
       "license": "免费商用（OPPO 声明）",
       "zipSize": 6663684,
       "fontTypeIndex": 3,
-      "index": 29,
-      "singleTypeIndex": 29,
-      "largeScreenIndex": 29,
-      "largeScreenSingleTypeIndex": 29
+      "index": 35,
+      "singleTypeIndex": 35,
+      "largeScreenIndex": 35,
+      "largeScreenSingleTypeIndex": 35
     },
     {
       "font": "GlowSansSC-Normal-Regular",
@@ -653,10 +785,10 @@
       "license": "OFL",
       "zipSize": 7542652,
       "fontTypeIndex": 3,
-      "index": 30,
-      "singleTypeIndex": 30,
-      "largeScreenIndex": 30,
-      "largeScreenSingleTypeIndex": 30
+      "index": 36,
+      "singleTypeIndex": 36,
+      "largeScreenIndex": 36,
+      "largeScreenSingleTypeIndex": 36
     },
     {
       "font": "TaipeiSansTCBeta-Regular",
@@ -675,10 +807,10 @@
       "license": "OFL",
       "zipSize": 10623298,
       "fontTypeIndex": 3,
-      "index": 31,
-      "singleTypeIndex": 31,
-      "largeScreenIndex": 31,
-      "largeScreenSingleTypeIndex": 31
+      "index": 37,
+      "singleTypeIndex": 37,
+      "largeScreenIndex": 37,
+      "largeScreenSingleTypeIndex": 37
     },
     {
       "font": "GenSekiGothicTW-Regular-TTF",
@@ -697,10 +829,10 @@
       "license": "OFL",
       "zipSize": 7891310,
       "fontTypeIndex": 3,
-      "index": 32,
-      "singleTypeIndex": 32,
-      "largeScreenIndex": 32,
-      "largeScreenSingleTypeIndex": 32
+      "index": 38,
+      "singleTypeIndex": 38,
+      "largeScreenIndex": 38,
+      "largeScreenSingleTypeIndex": 38
     },
     {
       "font": "LXGWClearGothic",
@@ -719,10 +851,10 @@
       "license": "IPA（免费商用）",
       "zipSize": 2815168,
       "fontTypeIndex": 3,
-      "index": 33,
-      "singleTypeIndex": 33,
-      "largeScreenIndex": 33,
-      "largeScreenSingleTypeIndex": 33
+      "index": 39,
+      "singleTypeIndex": 39,
+      "largeScreenIndex": 39,
+      "largeScreenSingleTypeIndex": 39
     },
     {
       "font": "LXGWNewClearGothic-Regular",
@@ -741,10 +873,10 @@
       "license": "IPA（免费商用）",
       "zipSize": 1602902,
       "fontTypeIndex": 3,
-      "index": 34,
-      "singleTypeIndex": 34,
-      "largeScreenIndex": 34,
-      "largeScreenSingleTypeIndex": 34
+      "index": 40,
+      "singleTypeIndex": 40,
+      "largeScreenIndex": 40,
+      "largeScreenSingleTypeIndex": 40
     },
     {
       "font": "LXGWFasmartGothic",
@@ -763,10 +895,10 @@
       "license": "IPA（免费商用）",
       "zipSize": 1410805,
       "fontTypeIndex": 3,
-      "index": 35,
-      "singleTypeIndex": 35,
-      "largeScreenIndex": 35,
-      "largeScreenSingleTypeIndex": 35
+      "index": 41,
+      "singleTypeIndex": 41,
+      "largeScreenIndex": 41,
+      "largeScreenSingleTypeIndex": 41
     },
     {
       "font": "LXGW975GothicSC-400W",
@@ -785,10 +917,10 @@
       "license": "Apache 2.0",
       "zipSize": 5572951,
       "fontTypeIndex": 3,
-      "index": 36,
-      "singleTypeIndex": 36,
-      "largeScreenIndex": 36,
-      "largeScreenSingleTypeIndex": 36
+      "index": 42,
+      "singleTypeIndex": 42,
+      "largeScreenIndex": 42,
+      "largeScreenSingleTypeIndex": 42
     },
     {
       "font": "LXGW975HazyGoSC-400W",
@@ -807,10 +939,10 @@
       "license": "Apache 2.0",
       "zipSize": 10152743,
       "fontTypeIndex": 3,
-      "index": 37,
-      "singleTypeIndex": 37,
-      "largeScreenIndex": 37,
-      "largeScreenSingleTypeIndex": 37
+      "index": 43,
+      "singleTypeIndex": 43,
+      "largeScreenIndex": 43,
+      "largeScreenSingleTypeIndex": 43
     },
     {
       "font": "LXGWMarkerGothic",
@@ -829,10 +961,10 @@
       "license": "OFL",
       "zipSize": 1175419,
       "fontTypeIndex": 3,
-      "index": 38,
-      "singleTypeIndex": 38,
-      "largeScreenIndex": 38,
-      "largeScreenSingleTypeIndex": 38
+      "index": 44,
+      "singleTypeIndex": 44,
+      "largeScreenIndex": 44,
+      "largeScreenSingleTypeIndex": 44
     },
     {
       "font": "SweiShearSansCJKsc-Regular",
@@ -851,10 +983,10 @@
       "license": "OFL",
       "zipSize": 6614654,
       "fontTypeIndex": 3,
-      "index": 39,
-      "singleTypeIndex": 39,
-      "largeScreenIndex": 39,
-      "largeScreenSingleTypeIndex": 39
+      "index": 45,
+      "singleTypeIndex": 45,
+      "largeScreenIndex": 45,
+      "largeScreenSingleTypeIndex": 45
     },
     {
       "font": "YRDZST-Regular",
@@ -873,10 +1005,10 @@
       "license": "免费商用（作者声明）",
       "zipSize": 2353449,
       "fontTypeIndex": 3,
-      "index": 40,
-      "singleTypeIndex": 40,
-      "largeScreenIndex": 40,
-      "largeScreenSingleTypeIndex": 40
+      "index": 46,
+      "singleTypeIndex": 46,
+      "largeScreenIndex": 46,
+      "largeScreenSingleTypeIndex": 46
     },
     {
       "font": "SJsuqian-Regular",
@@ -895,10 +1027,10 @@
       "license": "免费商用（作者声明）",
       "zipSize": 2243776,
       "fontTypeIndex": 3,
-      "index": 41,
-      "singleTypeIndex": 41,
-      "largeScreenIndex": 41,
-      "largeScreenSingleTypeIndex": 41
+      "index": 47,
+      "singleTypeIndex": 47,
+      "largeScreenIndex": 47,
+      "largeScreenSingleTypeIndex": 47
     },
     {
       "font": "FZHTJW--GB1-0",
@@ -917,10 +1049,10 @@
       "license": "免费商用（方正声明）",
       "zipSize": 2098758,
       "fontTypeIndex": 3,
-      "index": 42,
-      "singleTypeIndex": 42,
-      "largeScreenIndex": 42,
-      "largeScreenSingleTypeIndex": 42
+      "index": 48,
+      "singleTypeIndex": 48,
+      "largeScreenIndex": 48,
+      "largeScreenSingleTypeIndex": 48
     },
     {
       "font": "HuoXingWenHei-Regular",
@@ -939,10 +1071,32 @@
       "license": "OFL",
       "zipSize": 6356194,
       "fontTypeIndex": 3,
-      "index": 43,
-      "singleTypeIndex": 43,
-      "largeScreenIndex": 43,
-      "largeScreenSingleTypeIndex": 43
+      "index": 49,
+      "singleTypeIndex": 49,
+      "largeScreenIndex": 49,
+      "largeScreenSingleTypeIndex": 49
+    },
+    {
+      "font": "Fanmei-Hei",
+      "fontName": "繁梅黑体",
+      "version": "1.000",
+      "suffix": "ttf",
+      "fileSize": 4309944,
+      "url": "zip/Fanmei-Hei.zip",
+      "previewImageUrl": "preview/icon_free_fanmeihei_regular.png",
+      "postScriptName": "Fanmei-Hei",
+      "baseRegularValue": 1.5,
+      "isRegistered": 1,
+      "Sha256": "b317475b0fc0b3c5faecf0717640df6f6fb5295d4c2d30940cd99624cb36ee5e",
+      "fontType": "黑体",
+      "hasTraditionalGlyphs": 1,
+      "license": "0BSD（免费商用）",
+      "zipSize": 2129848,
+      "fontTypeIndex": 3,
+      "index": 50,
+      "singleTypeIndex": 50,
+      "largeScreenIndex": 50,
+      "largeScreenSingleTypeIndex": 50
     },
     {
       "font": "jiangchengyuanti400W",
@@ -961,14 +1115,14 @@
       "license": "OFL",
       "zipSize": 8757278,
       "fontTypeIndex": 4,
-      "index": 44,
-      "singleTypeIndex": 44,
-      "largeScreenIndex": 44,
-      "largeScreenSingleTypeIndex": 44
+      "index": 51,
+      "singleTypeIndex": 51,
+      "largeScreenIndex": 51,
+      "largeScreenSingleTypeIndex": 51
     },
     {
       "font": "975MaruSC-Regular",
-      "fontName": "975 圆体",
+      "fontName": "霞鹜 975 圆体",
       "version": "2.001",
       "suffix": "ttf",
       "fileSize": 18210012,
@@ -983,10 +1137,10 @@
       "license": "OFL",
       "zipSize": 10421157,
       "fontTypeIndex": 4,
-      "index": 45,
-      "singleTypeIndex": 45,
-      "largeScreenIndex": 45,
-      "largeScreenSingleTypeIndex": 45
+      "index": 52,
+      "singleTypeIndex": 52,
+      "largeScreenIndex": 52,
+      "largeScreenSingleTypeIndex": 52
     },
     {
       "font": "GenSenMaruGothicTW-Regular-TTF",
@@ -1005,10 +1159,10 @@
       "license": "OFL",
       "zipSize": 8162754,
       "fontTypeIndex": 4,
-      "index": 46,
-      "singleTypeIndex": 46,
-      "largeScreenIndex": 46,
-      "largeScreenSingleTypeIndex": 46
+      "index": 53,
+      "singleTypeIndex": 53,
+      "largeScreenIndex": 53,
+      "largeScreenSingleTypeIndex": 53
     },
     {
       "font": "MaoKenTangYuan-beta",
@@ -1027,10 +1181,10 @@
       "license": "OFL",
       "zipSize": 1575449,
       "fontTypeIndex": 4,
-      "index": 47,
-      "singleTypeIndex": 47,
-      "largeScreenIndex": 47,
-      "largeScreenSingleTypeIndex": 47
+      "index": 54,
+      "singleTypeIndex": 54,
+      "largeScreenIndex": 54,
+      "largeScreenSingleTypeIndex": 54
     },
     {
       "font": "MotoyaLMaru-W3-90ms-RKSJ-H",
@@ -1049,10 +1203,10 @@
       "license": "Apache 2.0",
       "zipSize": 1576771,
       "fontTypeIndex": 4,
-      "index": 48,
-      "singleTypeIndex": 48,
-      "largeScreenIndex": 48,
-      "largeScreenSingleTypeIndex": 48
+      "index": 55,
+      "singleTypeIndex": 55,
+      "largeScreenIndex": 55,
+      "largeScreenSingleTypeIndex": 55
     },
     {
       "font": "KingnamMaiyuanBeta",
@@ -1071,10 +1225,10 @@
       "license": "免费商用（作者声明）",
       "zipSize": 1692619,
       "fontTypeIndex": 4,
-      "index": 49,
-      "singleTypeIndex": 49,
-      "largeScreenIndex": 49,
-      "largeScreenSingleTypeIndex": 49
+      "index": 56,
+      "singleTypeIndex": 56,
+      "largeScreenIndex": 56,
+      "largeScreenSingleTypeIndex": 56
     },
     {
       "font": "KurewaGothicCjkTc-Regular",
@@ -1093,10 +1247,10 @@
       "license": "OFL",
       "zipSize": 3430349,
       "fontTypeIndex": 4,
-      "index": 50,
-      "singleTypeIndex": 50,
-      "largeScreenIndex": 50,
-      "largeScreenSingleTypeIndex": 50
+      "index": 57,
+      "singleTypeIndex": 57,
+      "largeScreenIndex": 57,
+      "largeScreenSingleTypeIndex": 57
     },
     {
       "font": "jf-openhuninn-1.0",
@@ -1115,10 +1269,10 @@
       "license": "OFL",
       "zipSize": 3868925,
       "fontTypeIndex": 4,
-      "index": 51,
-      "singleTypeIndex": 51,
-      "largeScreenIndex": 51,
-      "largeScreenSingleTypeIndex": 51
+      "index": 58,
+      "singleTypeIndex": 58,
+      "largeScreenIndex": 58,
+      "largeScreenSingleTypeIndex": 58
     },
     {
       "font": "LXGWWenKai-Regular",
@@ -1137,10 +1291,10 @@
       "license": "OFL",
       "zipSize": 9466582,
       "fontTypeIndex": 5,
-      "index": 52,
-      "singleTypeIndex": 52,
-      "largeScreenIndex": 52,
-      "largeScreenSingleTypeIndex": 52
+      "index": 59,
+      "singleTypeIndex": 59,
+      "largeScreenIndex": 59,
+      "largeScreenSingleTypeIndex": 59
     },
     {
       "font": "LXGWWenKai-Bold",
@@ -1159,15 +1313,15 @@
       "license": "OFL",
       "zipSize": 9553114,
       "fontTypeIndex": 5,
-      "index": 53,
-      "singleTypeIndex": 53,
-      "largeScreenIndex": 53,
-      "largeScreenSingleTypeIndex": 53
+      "index": 60,
+      "singleTypeIndex": 60,
+      "largeScreenIndex": 60,
+      "largeScreenSingleTypeIndex": 60
     },
     {
       "font": "xwwk",
       "fontName": "霞鹜文楷 GB 粗体",
-      "index": 54,
+      "index": 61,
       "version": "1.000",
       "suffix": "ttf",
       "zipSize": 19458642,
@@ -1179,16 +1333,16 @@
       "Sha256": "4bf1ba1c6b4350bb3281a4950869ab4754c75c530cfa9c9845d2b3b9b25b517b",
       "fontType": "楷体",
       "fontTypeIndex": 5,
-      "singleTypeIndex": 54,
-      "largeScreenIndex": 54,
-      "largeScreenSingleTypeIndex": 54,
+      "singleTypeIndex": 61,
+      "largeScreenIndex": 61,
+      "largeScreenSingleTypeIndex": 61,
       "hasTraditionalGlyphs": 1,
       "license": "OFL"
     },
     {
       "font": "LXGW-Bright-Regular",
       "fontName": "霞鹜文楷 亮体",
-      "index": 55,
+      "index": 62,
       "version": "5.526",
       "suffix": "ttf",
       "zipSize": 8052463,
@@ -1203,14 +1357,14 @@
       "license": "OFL",
       "package": "lxgwwenkaibright",
       "fontTypeIndex": 5,
-      "singleTypeIndex": 55,
-      "largeScreenIndex": 55,
-      "largeScreenSingleTypeIndex": 55
+      "singleTypeIndex": 62,
+      "largeScreenIndex": 62,
+      "largeScreenSingleTypeIndex": 62
     },
     {
       "font": "LXGW-Bright-Medium",
       "fontName": "霞鹜文楷 亮体 中黑",
-      "index": 56,
+      "index": 63,
       "version": "5.526",
       "suffix": "ttf",
       "zipSize": 8058702,
@@ -1225,14 +1379,14 @@
       "license": "OFL",
       "package": "lxgwwenkaibright",
       "fontTypeIndex": 5,
-      "singleTypeIndex": 56,
-      "largeScreenIndex": 56,
-      "largeScreenSingleTypeIndex": 56
+      "singleTypeIndex": 63,
+      "largeScreenIndex": 63,
+      "largeScreenSingleTypeIndex": 63
     },
     {
       "font": "MoonStarsKai-Regular",
       "fontName": "月星楷",
-      "index": 57,
+      "index": 64,
       "version": "1.102",
       "suffix": "ttf",
       "zipSize": 9590019,
@@ -1247,14 +1401,14 @@
       "license": "OFL",
       "package": "moon-stars-kai",
       "fontTypeIndex": 5,
-      "singleTypeIndex": 57,
-      "largeScreenIndex": 57,
-      "largeScreenSingleTypeIndex": 57
+      "singleTypeIndex": 64,
+      "largeScreenIndex": 64,
+      "largeScreenSingleTypeIndex": 64
     },
     {
       "font": "MoonStarsKai-Bold",
       "fontName": "月星楷 粗体",
-      "index": 58,
+      "index": 65,
       "version": "1.102",
       "suffix": "ttf",
       "zipSize": 9979301,
@@ -1269,14 +1423,14 @@
       "license": "OFL",
       "package": "moon-stars-kai",
       "fontTypeIndex": 5,
-      "singleTypeIndex": 58,
-      "largeScreenIndex": 58,
-      "largeScreenSingleTypeIndex": 58
+      "singleTypeIndex": 65,
+      "largeScreenIndex": 65,
+      "largeScreenSingleTypeIndex": 65
     },
     {
       "font": "XuandongKaishu",
       "fontName": "玄冬楷书",
-      "index": 59,
+      "index": 66,
       "version": "0.10",
       "suffix": "otf",
       "zipSize": 5683911,
@@ -1291,14 +1445,14 @@
       "license": "OFL",
       "package": "xuandongkaishu",
       "fontTypeIndex": 5,
-      "singleTypeIndex": 59,
-      "largeScreenIndex": 59,
-      "largeScreenSingleTypeIndex": 59
+      "singleTypeIndex": 66,
+      "largeScreenIndex": 66,
+      "largeScreenSingleTypeIndex": 66
     },
     {
       "font": "Yozai-Regular",
       "fontName": "悠哉字体",
-      "index": 60,
+      "index": 67,
       "version": "0.864",
       "suffix": "ttf",
       "zipSize": 9874466,
@@ -1313,14 +1467,14 @@
       "license": "OFL",
       "package": "yozai",
       "fontTypeIndex": 5,
-      "singleTypeIndex": 60,
-      "largeScreenIndex": 60,
-      "largeScreenSingleTypeIndex": 60
+      "singleTypeIndex": 67,
+      "largeScreenIndex": 67,
+      "largeScreenSingleTypeIndex": 67
     },
     {
       "font": "Yozai-Medium",
       "fontName": "悠哉字体 中黑",
-      "index": 61,
+      "index": 68,
       "version": "0.864",
       "suffix": "ttf",
       "zipSize": 9771911,
@@ -1335,14 +1489,14 @@
       "license": "OFL",
       "package": "yozai",
       "fontTypeIndex": 5,
-      "singleTypeIndex": 61,
-      "largeScreenIndex": 61,
-      "largeScreenSingleTypeIndex": 61
+      "singleTypeIndex": 68,
+      "largeScreenIndex": 68,
+      "largeScreenSingleTypeIndex": 68
     },
     {
       "font": "ChillKai",
       "fontName": "寒蝉正楷体",
-      "index": 62,
+      "index": 69,
       "version": "0.000",
       "suffix": "ttf",
       "zipSize": 19051511,
@@ -1354,15 +1508,15 @@
       "Sha256": "3e90e00d8c47acb25f0c604ef0bc6c1e1fa2e143190ef9956d7897720b5cace6",
       "fontType": "楷体",
       "fontTypeIndex": 5,
-      "singleTypeIndex": 62,
-      "largeScreenIndex": 62,
-      "largeScreenSingleTypeIndex": 62,
+      "singleTypeIndex": 69,
+      "largeScreenIndex": 69,
+      "largeScreenSingleTypeIndex": 69,
       "license": "政府开放资料授权"
     },
     {
       "font": "HuiwenZhengkai-Regular",
       "fontName": "汇文正楷",
-      "index": 63,
+      "index": 70,
       "version": "0.000",
       "suffix": "ttf",
       "zipSize": 9819198,
@@ -1374,9 +1528,9 @@
       "Sha256": "11a49557f9da6034d397a89227067c820149582b5df74aca56d119db6d2390e7",
       "fontType": "楷体",
       "fontTypeIndex": 5,
-      "singleTypeIndex": 63,
-      "largeScreenIndex": 63,
-      "largeScreenSingleTypeIndex": 63,
+      "singleTypeIndex": 70,
+      "largeScreenIndex": 70,
+      "largeScreenSingleTypeIndex": 70,
       "license": "免费商用（作者声明）"
     },
     {
@@ -1396,10 +1550,10 @@
       "license": "政府开放资料授权",
       "zipSize": 18486313,
       "fontTypeIndex": 5,
-      "index": 64,
-      "singleTypeIndex": 64,
-      "largeScreenIndex": 64,
-      "largeScreenSingleTypeIndex": 64
+      "index": 71,
+      "singleTypeIndex": 71,
+      "largeScreenIndex": 71,
+      "largeScreenSingleTypeIndex": 71
     },
     {
       "font": "TW-MOE-Std-Kai",
@@ -1418,10 +1572,10 @@
       "license": "政府开放资料授权",
       "zipSize": 10209806,
       "fontTypeIndex": 5,
-      "index": 65,
-      "singleTypeIndex": 65,
-      "largeScreenIndex": 65,
-      "largeScreenSingleTypeIndex": 65
+      "index": 72,
+      "singleTypeIndex": 72,
+      "largeScreenIndex": 72,
+      "largeScreenSingleTypeIndex": 72
     },
     {
       "font": "Free HK Kai 4700",
@@ -1440,10 +1594,10 @@
       "license": "免费商用（作者声明）",
       "zipSize": 3731214,
       "fontTypeIndex": 5,
-      "index": 66,
-      "singleTypeIndex": 66,
-      "largeScreenIndex": 66,
-      "largeScreenSingleTypeIndex": 66
+      "index": 73,
+      "singleTypeIndex": 73,
+      "largeScreenIndex": 73,
+      "largeScreenSingleTypeIndex": 73
     },
     {
       "font": "FengKai-Regular",
@@ -1462,10 +1616,10 @@
       "license": "免费商用（作者声明）",
       "zipSize": 16703265,
       "fontTypeIndex": 5,
-      "index": 67,
-      "singleTypeIndex": 67,
-      "largeScreenIndex": 67,
-      "largeScreenSingleTypeIndex": 67
+      "index": 74,
+      "singleTypeIndex": 74,
+      "largeScreenIndex": 74,
+      "largeScreenSingleTypeIndex": 74
     },
     {
       "font": "Slidexiaxing-Regular",
@@ -1484,10 +1638,10 @@
       "license": "免费商用（字由）",
       "zipSize": 5661690,
       "fontTypeIndex": 5,
-      "index": 68,
-      "singleTypeIndex": 68,
-      "largeScreenIndex": 68,
-      "largeScreenSingleTypeIndex": 68
+      "index": 75,
+      "singleTypeIndex": 75,
+      "largeScreenIndex": 75,
+      "largeScreenSingleTypeIndex": 75
     },
     {
       "font": "Slidechunfeng-Regular",
@@ -1506,10 +1660,10 @@
       "license": "免费商用（字由）",
       "zipSize": 5498716,
       "fontTypeIndex": 5,
-      "index": 69,
-      "singleTypeIndex": 69,
-      "largeScreenIndex": 69,
-      "largeScreenSingleTypeIndex": 69
+      "index": 76,
+      "singleTypeIndex": 76,
+      "largeScreenIndex": 76,
+      "largeScreenSingleTypeIndex": 76
     },
     {
       "font": "Slideqiuhong-Regular",
@@ -1528,10 +1682,10 @@
       "license": "免费商用（字由）",
       "zipSize": 7989223,
       "fontTypeIndex": 5,
-      "index": 70,
-      "singleTypeIndex": 70,
-      "largeScreenIndex": 70,
-      "largeScreenSingleTypeIndex": 70
+      "index": 77,
+      "singleTypeIndex": 77,
+      "largeScreenIndex": 77,
+      "largeScreenSingleTypeIndex": 77
     },
     {
       "font": "slideyouran-Regular",
@@ -1550,10 +1704,10 @@
       "license": "免费商用（字由）",
       "zipSize": 6867264,
       "fontTypeIndex": 5,
-      "index": 71,
-      "singleTypeIndex": 71,
-      "largeScreenIndex": 71,
-      "largeScreenSingleTypeIndex": 71
+      "index": 78,
+      "singleTypeIndex": 78,
+      "largeScreenIndex": 78,
+      "largeScreenSingleTypeIndex": 78
     },
     {
       "font": "SJxingkai-C-Regular",
@@ -1572,10 +1726,10 @@
       "license": "免费商用（作者声明）",
       "zipSize": 4080848,
       "fontTypeIndex": 5,
-      "index": 72,
-      "singleTypeIndex": 72,
-      "largeScreenIndex": 72,
-      "largeScreenSingleTypeIndex": 72
+      "index": 79,
+      "singleTypeIndex": 79,
+      "largeScreenIndex": 79,
+      "largeScreenSingleTypeIndex": 79
     },
     {
       "font": "qiandoKôwS",
@@ -1594,10 +1748,10 @@
       "license": "免费商用（作者声明）",
       "zipSize": 1194979,
       "fontTypeIndex": 5,
-      "index": 73,
-      "singleTypeIndex": 73,
-      "largeScreenIndex": 73,
-      "largeScreenSingleTypeIndex": 73
+      "index": 80,
+      "singleTypeIndex": 80,
+      "largeScreenIndex": 80,
+      "largeScreenSingleTypeIndex": 80
     },
     {
       "font": "ToneOZ-Pinyin-WenKai-Regular",
@@ -1616,10 +1770,10 @@
       "license": "OFL",
       "zipSize": 5639405,
       "fontTypeIndex": 5,
-      "index": 74,
-      "singleTypeIndex": 74,
-      "largeScreenIndex": 74,
-      "largeScreenSingleTypeIndex": 74
+      "index": 81,
+      "singleTypeIndex": 81,
+      "largeScreenIndex": 81,
+      "largeScreenSingleTypeIndex": 81
     },
     {
       "font": "FZKTJW--GB1-0",
@@ -1638,15 +1792,103 @@
       "license": "免费商用（方正声明）",
       "zipSize": 2142358,
       "fontTypeIndex": 5,
-      "index": 75,
-      "singleTypeIndex": 75,
-      "largeScreenIndex": 75,
-      "largeScreenSingleTypeIndex": 75
+      "index": 82,
+      "singleTypeIndex": 82,
+      "largeScreenIndex": 82,
+      "largeScreenSingleTypeIndex": 82
+    },
+    {
+      "font": "LXGWZhenKaiSlabGB-Regular",
+      "fontName": "霞鹜臻楷 Slab GB",
+      "version": "0.827",
+      "suffix": "ttf",
+      "fileSize": 17453376,
+      "url": "zip/LXGWZhenKaiSlabGB-Regular.zip",
+      "previewImageUrl": "preview/icon_free_lxgwzhenkaishlabgb_regular.png",
+      "postScriptName": "LXGWZhenKaiSlabGB-Regular",
+      "baseRegularValue": 1.5,
+      "isRegistered": 1,
+      "Sha256": "bf4ea8c39b51784469020120125715d3075137233fe337b5d0a7327f9dfc03bd",
+      "fontType": "楷体",
+      "hasTraditionalGlyphs": 1,
+      "license": "OFL",
+      "zipSize": 11606203,
+      "fontTypeIndex": 5,
+      "index": 83,
+      "singleTypeIndex": 83,
+      "largeScreenIndex": 83,
+      "largeScreenSingleTypeIndex": 83
+    },
+    {
+      "font": "PengliWenKai-Regular",
+      "fontName": "彭蠡文楷",
+      "version": "1.034",
+      "suffix": "ttf",
+      "fileSize": 10077076,
+      "url": "zip/PengliWenKai-Regular.zip",
+      "previewImageUrl": "preview/icon_free_pengliwenkai_regular.png",
+      "postScriptName": "PengliWenKai-Regular",
+      "baseRegularValue": 1.5,
+      "isRegistered": 1,
+      "Sha256": "e82c946916526f6d30b8fccd137c2768b02a03813b367d4c87b88ec135750d1a",
+      "fontType": "楷体",
+      "hasTraditionalGlyphs": 1,
+      "license": "OFL",
+      "zipSize": 6048934,
+      "fontTypeIndex": 5,
+      "index": 84,
+      "singleTypeIndex": 84,
+      "largeScreenIndex": 84,
+      "largeScreenSingleTypeIndex": 84
+    },
+    {
+      "font": "FusionKaiJ-Regular",
+      "fontName": "缝合楷 J",
+      "version": "24.134",
+      "suffix": "ttf",
+      "fileSize": 15261552,
+      "url": "zip/FusionKaiJ-Regular.zip",
+      "previewImageUrl": "preview/icon_free_fusionkaij_regular.png",
+      "postScriptName": "FusionKaiJ-Regular",
+      "baseRegularValue": 1.5,
+      "isRegistered": 1,
+      "Sha256": "fd4eb05a8ae1480957bfe0372728bfde1171015c74b1ac349c889ae740751018",
+      "fontType": "楷体",
+      "hasTraditionalGlyphs": 1,
+      "license": "OFL",
+      "zipSize": 8583031,
+      "fontTypeIndex": 5,
+      "index": 85,
+      "singleTypeIndex": 85,
+      "largeScreenIndex": 85,
+      "largeScreenSingleTypeIndex": 85
+    },
+    {
+      "font": "FusionKaiT-Regular",
+      "fontName": "缝合楷 T",
+      "version": "24.134",
+      "suffix": "ttf",
+      "fileSize": 13448302,
+      "url": "zip/FusionKaiT-Regular.zip",
+      "previewImageUrl": "preview/icon_free_fusionkait_regular.png",
+      "postScriptName": "FusionKaiT-Regular",
+      "baseRegularValue": 1.5,
+      "isRegistered": 1,
+      "Sha256": "3043a7637fdd5e3ae1d55ee6820b41396c7d72de0575b8a49c24d09053f5f542",
+      "fontType": "楷体",
+      "hasTraditionalGlyphs": 1,
+      "license": "OFL",
+      "zipSize": 7512054,
+      "fontTypeIndex": 5,
+      "index": 86,
+      "singleTypeIndex": 86,
+      "largeScreenIndex": 86,
+      "largeScreenSingleTypeIndex": 86
     },
     {
       "font": "XiaolaiSC",
       "fontName": "小赖字体",
-      "index": 76,
+      "index": 87,
       "version": "3.11",
       "suffix": "ttf",
       "zipSize": 14473636,
@@ -1661,9 +1903,9 @@
       "license": "OFL",
       "package": "xiaolai",
       "fontTypeIndex": 6,
-      "singleTypeIndex": 76,
-      "largeScreenIndex": 76,
-      "largeScreenSingleTypeIndex": 76
+      "singleTypeIndex": 87,
+      "largeScreenIndex": 87,
+      "largeScreenSingleTypeIndex": 87
     },
     {
       "font": "JasonWriting1",
@@ -1682,10 +1924,10 @@
       "license": "OFL",
       "zipSize": 3993895,
       "fontTypeIndex": 6,
-      "index": 77,
-      "singleTypeIndex": 77,
-      "largeScreenIndex": 77,
-      "largeScreenSingleTypeIndex": 77
+      "index": 88,
+      "singleTypeIndex": 88,
+      "largeScreenIndex": 88,
+      "largeScreenSingleTypeIndex": 88
     },
     {
       "font": "JasonWriting2",
@@ -1704,10 +1946,10 @@
       "license": "OFL",
       "zipSize": 3242433,
       "fontTypeIndex": 6,
-      "index": 78,
-      "singleTypeIndex": 78,
-      "largeScreenIndex": 78,
-      "largeScreenSingleTypeIndex": 78
+      "index": 89,
+      "singleTypeIndex": 89,
+      "largeScreenIndex": 89,
+      "largeScreenSingleTypeIndex": 89
     },
     {
       "font": "JasonHandwriting3",
@@ -1726,10 +1968,10 @@
       "license": "OFL",
       "zipSize": 1870786,
       "fontTypeIndex": 6,
-      "index": 79,
-      "singleTypeIndex": 79,
-      "largeScreenIndex": 79,
-      "largeScreenSingleTypeIndex": 79
+      "index": 90,
+      "singleTypeIndex": 90,
+      "largeScreenIndex": 90,
+      "largeScreenSingleTypeIndex": 90
     },
     {
       "font": "JasonHandwriting4-Regular",
@@ -1748,10 +1990,10 @@
       "license": "OFL",
       "zipSize": 2522779,
       "fontTypeIndex": 6,
-      "index": 80,
-      "singleTypeIndex": 80,
-      "largeScreenIndex": 80,
-      "largeScreenSingleTypeIndex": 80
+      "index": 91,
+      "singleTypeIndex": 91,
+      "largeScreenIndex": 91,
+      "largeScreenSingleTypeIndex": 91
     },
     {
       "font": "JasonHandwriting5-Regular",
@@ -1770,10 +2012,10 @@
       "license": "OFL",
       "zipSize": 3110300,
       "fontTypeIndex": 6,
-      "index": 81,
-      "singleTypeIndex": 81,
-      "largeScreenIndex": 81,
-      "largeScreenSingleTypeIndex": 81
+      "index": 92,
+      "singleTypeIndex": 92,
+      "largeScreenIndex": 92,
+      "largeScreenSingleTypeIndex": 92
     },
     {
       "font": "Muyao-Softbrush",
@@ -1792,10 +2034,10 @@
       "license": "免费商用（作者声明）",
       "zipSize": 2709688,
       "fontTypeIndex": 6,
-      "index": 82,
-      "singleTypeIndex": 82,
-      "largeScreenIndex": 82,
-      "largeScreenSingleTypeIndex": 82
+      "index": 93,
+      "singleTypeIndex": 93,
+      "largeScreenIndex": 93,
+      "largeScreenSingleTypeIndex": 93
     },
     {
       "font": "MuyaoPleased",
@@ -1814,10 +2056,10 @@
       "license": "免费商用（作者声明）",
       "zipSize": 2126089,
       "fontTypeIndex": 6,
-      "index": 83,
-      "singleTypeIndex": 83,
-      "largeScreenIndex": 83,
-      "largeScreenSingleTypeIndex": 83
+      "index": 94,
+      "singleTypeIndex": 94,
+      "largeScreenIndex": 94,
+      "largeScreenSingleTypeIndex": 94
     },
     {
       "font": "PinRuShouXieTi-Regular",
@@ -1836,10 +2078,10 @@
       "license": "免费商用（作者声明）",
       "zipSize": 4737283,
       "fontTypeIndex": 6,
-      "index": 84,
-      "singleTypeIndex": 84,
-      "largeScreenIndex": 84,
-      "largeScreenSingleTypeIndex": 84
+      "index": 95,
+      "singleTypeIndex": 95,
+      "largeScreenIndex": 95,
+      "largeScreenSingleTypeIndex": 95
     },
     {
       "font": "NaniFont-Regular",
@@ -1858,10 +2100,10 @@
       "license": "OFL",
       "zipSize": 10623634,
       "fontTypeIndex": 6,
-      "index": 85,
-      "singleTypeIndex": 85,
-      "largeScreenIndex": 85,
-      "largeScreenSingleTypeIndex": 85
+      "index": 96,
+      "singleTypeIndex": 96,
+      "largeScreenIndex": 96,
+      "largeScreenSingleTypeIndex": 96
     },
     {
       "font": "Mengshen-Handwritten-SC",
@@ -1880,10 +2122,10 @@
       "license": "免费商用（作者声明）",
       "zipSize": 12176129,
       "fontTypeIndex": 6,
-      "index": 86,
-      "singleTypeIndex": 86,
-      "largeScreenIndex": 86,
-      "largeScreenSingleTypeIndex": 86
+      "index": 97,
+      "singleTypeIndex": 97,
+      "largeScreenIndex": 97,
+      "largeScreenSingleTypeIndex": 97
     },
     {
       "font": "cjkFontsHandwriting4",
@@ -1902,10 +2144,10 @@
       "license": "免费商用（作者声明）",
       "zipSize": 7614112,
       "fontTypeIndex": 6,
-      "index": 87,
-      "singleTypeIndex": 87,
-      "largeScreenIndex": 87,
-      "largeScreenSingleTypeIndex": 87
+      "index": 98,
+      "singleTypeIndex": 98,
+      "largeScreenIndex": 98,
+      "largeScreenSingleTypeIndex": 98
     },
     {
       "font": "851tegakizatsu",
@@ -1924,10 +2166,10 @@
       "license": "免费商用（作者声明）",
       "zipSize": 16087232,
       "fontTypeIndex": 6,
-      "index": 88,
-      "singleTypeIndex": 88,
-      "largeScreenIndex": 88,
-      "largeScreenSingleTypeIndex": 88
+      "index": 99,
+      "singleTypeIndex": 99,
+      "largeScreenIndex": 99,
+      "largeScreenSingleTypeIndex": 99
     }
   ]
 }
