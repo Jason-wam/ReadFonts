@@ -138,6 +138,21 @@
             text-align: center;
         }
 
+        a.font {
+            color: inherit;
+            text-decoration: none;
+            transition: border-color .15s ease, transform .15s ease;
+        }
+
+        a.font:hover {
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        a.font:active {
+            transform: translateY(0);
+        }
+
         .font img {
             width: 100%;
             max-width: 270px;
@@ -176,7 +191,7 @@
 <body>
     <main>
         <h1>墨伴字体仓库</h1>
-        <p class="lead">收录 99 款开源 / 免费商用中文字体。点击下方按钮，把本仓库索引载入「墨伴」，随后可在「我的 → 字体管理 → 字体仓库」中下载字体。</p>
+        <p class="lead">收录 99 款开源 / 免费商用中文字体。点击下方按钮，把本仓库索引载入「墨伴」；也可直接点击字体卡片下载字体。</p>
 
         <section class="card">
             <a class="btn" id="open-app" href="#">在墨伴中打开</a>
@@ -242,11 +257,23 @@
                         return;
                     }
                     list.innerHTML = '';
+                    var REPO_RAW = 'https://raw.githubusercontent.com/Jason-wam/ReadFonts/master/';
+                    var DOWNLOAD_PROXY = 'https://ghfast.top/';
                     items.slice().sort(function (a, b) {
                         return (a.index || 0) - (b.index || 0);
                     }).forEach(function (item) {
-                        var card = document.createElement('div');
+                        var card = document.createElement('a');
                         card.className = 'font';
+                        var zipUrl = item.url || '';
+                        if (zipUrl && !/^https?:\/\//i.test(zipUrl)) {
+                            zipUrl = REPO_RAW + zipUrl.replace(/^\.?\//, '');
+                        }
+                        if (zipUrl) {
+                            card.href = DOWNLOAD_PROXY + zipUrl;
+                            card.target = '_blank';
+                            card.rel = 'noopener noreferrer';
+                            card.title = '下载 ' + (item.fontName || item.font || '字体');
+                        }
 
                         var img = document.createElement('img');
                         img.loading = 'lazy';
