@@ -250,7 +250,7 @@
                 }
             };
 
-            fetch('font_index.json')
+            fetch(INDEX_URL)
                 .then(function (res) { return res.json(); })
                 .then(function (data) {
                     var items = (data && data.items) || [];
