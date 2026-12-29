@@ -2570,27 +2570,27 @@
       "iconUrl": "icon/icon_free_clawdmono_regular.svg"
     },
     {
-      "font": "ChillBitmap7x",
-      "fontName": "寒蝉点阵体 7px",
-      "version": "2.500",
+      "font": "ChillBitmap_16px",
+      "fontName": "寒蝉点阵体 16px",
+      "version": "1.000",
       "suffix": "ttf",
-      "fileSize": 3932896,
-      "url": "zip/ChillBitmap7x.zip",
-      "previewImageUrl": "preview/icon_free_chillbitmap7x.png",
-      "postScriptName": "ChillBitmap7x",
+      "fileSize": 12636508,
+      "url": "zip/ChillBitmap_16px.zip",
+      "previewImageUrl": "preview/icon_free_chillbitmap_16px.png",
+      "postScriptName": "ChillBitmap_16px",
       "baseRegularValue": 1.5,
       "isRegistered": 1,
-      "Sha256": "a22c0fb431b99f282fc93e5a56276eb52d00b10c9d4cfc17c597a8537405dae0",
+      "Sha256": "9c699de0d24e482700fa0a08ce3abe58ef2ceaf6173323c77b767c72cd538512",
       "fontType": "点阵",
       "hasTraditionalGlyphs": 1,
       "license": "OFL",
-      "zipSize": 1361440,
+      "zipSize": 2858296,
       "fontTypeIndex": 8,
       "index": 113,
       "singleTypeIndex": 113,
       "largeScreenIndex": 113,
       "largeScreenSingleTypeIndex": 113,
-      "iconUrl": "icon/icon_free_chillbitmap7x.svg"
+      "iconUrl": "icon/icon_free_chillbitmap_16px.svg"
     }
   ]
 }

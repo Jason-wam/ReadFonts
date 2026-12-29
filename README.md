@@ -178,7 +178,7 @@
 
 | # | 字体 | 格式 | 解压后大小 | 授权 | 预览 |
 | --- | --- | --- | --- | --- | --- |
-| 113 | 寒蝉点阵体 7px | ttf | 3.8 MB | OFL | [查看](preview/icon_free_chillbitmap7x.png) |
+| 113 | 寒蝉点阵体 16px | ttf | 12.1 MB | OFL | [查看](preview/icon_free_chillbitmap_16px.png) |
 
 > 序号对应 `font_index.json` 中的 `index` 字段，完整元数据（PostScript 名、SHA256、大小、授权等）见该文件。
 
@@ -276,7 +276,7 @@ mobanreader://fontrepo?url=https%3A%2F%2Fraw.githubusercontent.com%2FJason-wam%2
 - **猎人峻黑体**：SIL OFL 1.1，AIGC创意猎人基于思源黑体改造，来源 [100font](https://www.100font.com/thread-1969.htm)
 - **自由手写体 / 清风手书**：作者青橙阳光声明免费商用（允许软件 APP 嵌入，禁止修改、衍生与出售字库），来源 [猫啃网](https://www.maoken.com/)
 - **爪迹等宽（Clawd Mono）**：Arphic Public License（APL），来源 [Carlown/Clawd-Mono](https://github.com/Carlown/Clawd-Mono)
-- **寒蝉点阵体 7px（ChillBitmap7x）**：SIL OFL 1.1，作者 Warren2060 / ChillType，来源 [Warren2060/ChillBitmap](https://github.com/Warren2060/ChillBitmap)（[gitcode 镜像](https://gitcode.com/gh_mirrors/ch/ChillBitmap)）
+- **寒蝉点阵体 16px（ChillBitmap_16px）**：SIL OFL 1.1（另附 GPL v2+ 字体嵌入例外），作者 Warren2060 / ChillType，基于 Unifont 改造，来源 [Warren2060/ChillBitmap v2.502](https://github.com/Warren2060/ChillBitmap/releases/tag/v2.502)（[gitcode 镜像](https://gitcode.com/gh_mirrors/ch/ChillBitmap)）
 
 ## 目录结构
 
