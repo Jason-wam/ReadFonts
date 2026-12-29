@@ -2568,6 +2568,29 @@
       "largeScreenIndex": 112,
       "largeScreenSingleTypeIndex": 112,
       "iconUrl": "icon/icon_free_clawdmono_regular.svg"
+    },
+    {
+      "font": "ChillBitmap7x",
+      "fontName": "寒蝉点阵体 7px",
+      "version": "2.500",
+      "suffix": "ttf",
+      "fileSize": 3932896,
+      "url": "zip/ChillBitmap7x.zip",
+      "previewImageUrl": "preview/icon_free_chillbitmap7x.png",
+      "postScriptName": "ChillBitmap7x",
+      "baseRegularValue": 1.5,
+      "isRegistered": 1,
+      "Sha256": "a22c0fb431b99f282fc93e5a56276eb52d00b10c9d4cfc17c597a8537405dae0",
+      "fontType": "点阵",
+      "hasTraditionalGlyphs": 1,
+      "license": "OFL",
+      "zipSize": 1361440,
+      "fontTypeIndex": 8,
+      "index": 113,
+      "singleTypeIndex": 113,
+      "largeScreenIndex": 113,
+      "largeScreenSingleTypeIndex": 113,
+      "iconUrl": "icon/icon_free_chillbitmap7x.svg"
     }
   ]
 }

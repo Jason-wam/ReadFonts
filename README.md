@@ -1,6 +1,6 @@
 # 墨伴字体仓库
 
-供「墨伴」App 与 Web 阅读页使用的字体索引仓库，收录 112 款开源 / 免费商用中文字体。
+供「墨伴」App 与 Web 阅读页使用的字体索引仓库，收录 113 款开源 / 免费商用中文字体。
 
 > 一键导入：[在墨伴中打开字体仓库](https://jason-wam.github.io/ReadFonts/)（手机端点击后自动把本仓库索引载入 App）
 
@@ -25,7 +25,7 @@
 
 ## 字体索引
 
-按字形风格分组，共 112 款。
+按字形风格分组，共 113 款。
 
 ### 宋体（25 款）
 
@@ -174,6 +174,12 @@
 | --- | --- | --- | --- | --- | --- |
 | 112 | 爪迹等宽 | ttf | 14.1 MB | APL（免费商用） | [查看](preview/icon_free_clawdmono_regular.png) |
 
+### 点阵（1 款）
+
+| # | 字体 | 格式 | 解压后大小 | 授权 | 预览 |
+| --- | --- | --- | --- | --- | --- |
+| 113 | 寒蝉点阵体 7px | ttf | 3.8 MB | OFL | [查看](preview/icon_free_chillbitmap7x.png) |
+
 > 序号对应 `font_index.json` 中的 `index` 字段，完整元数据（PostScript 名、SHA256、大小、授权等）见该文件。
 
 ## 一键导入到 App
@@ -227,7 +233,7 @@ mobanreader://fontrepo?url=https%3A%2F%2Fraw.githubusercontent.com%2FJason-wam%2
 | `iconUrl` | 方形字体图标相对路径（`icon/*.svg`，用该字体自身字形渲染的「永」字，客户端字体仓库列表使用） |
 | `postScriptName` | PostScript 名，与 `suffix` 拼接作为字体唯一标识 |
 | `Sha256` | 字体文件 SHA256 |
-| `fontType` | 分类：宋体 / 仿宋 / 黑体 / 圆体 / 楷体 / 手写 / 等宽 |
+| `fontType` | 分类：宋体 / 仿宋 / 黑体 / 圆体 / 楷体 / 手写 / 等宽 / 点阵 |
 | `fontTypeIndex` | 分类排序 |
 | `singleTypeIndex` | 单屏排序 |
 | `largeScreenIndex` | 大屏排序 |
@@ -270,6 +276,7 @@ mobanreader://fontrepo?url=https%3A%2F%2Fraw.githubusercontent.com%2FJason-wam%2
 - **猎人峻黑体**：SIL OFL 1.1，AIGC创意猎人基于思源黑体改造，来源 [100font](https://www.100font.com/thread-1969.htm)
 - **自由手写体 / 清风手书**：作者青橙阳光声明免费商用（允许软件 APP 嵌入，禁止修改、衍生与出售字库），来源 [猫啃网](https://www.maoken.com/)
 - **爪迹等宽（Clawd Mono）**：Arphic Public License（APL），来源 [Carlown/Clawd-Mono](https://github.com/Carlown/Clawd-Mono)
+- **寒蝉点阵体 7px（ChillBitmap7x）**：SIL OFL 1.1，作者 Warren2060 / ChillType，来源 [Warren2060/ChillBitmap](https://github.com/Warren2060/ChillBitmap)（[gitcode 镜像](https://gitcode.com/gh_mirrors/ch/ChillBitmap)）
 
 ## 目录结构
 
