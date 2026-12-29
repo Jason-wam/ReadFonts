@@ -213,7 +213,8 @@ mobanreader://fontrepo?url=https%3A%2F%2Fraw.githubusercontent.com%2FJason-wam%2
 | `zipSize` | zip 压缩包字节数 |
 | `fileSize` | 解压后字体字节数 |
 | `url` | 字体 zip 相对路径（如 `zip/Yozai-Regular.zip`），也可写绝对地址 |
-| `previewImageUrl` | 预览图相对路径（App 端读取同名 `.svg`，网页端读取 `.png`） |
+| `previewImageUrl` | 预览图相对路径（字体名称文字预览；App 端读取同名 `.svg`，网页端读取 `.png`） |
+| `iconUrl` | 方形字体图标相对路径（`icon/*.svg`，用该字体自身字形渲染的「永」字，客户端字体仓库列表使用） |
 | `postScriptName` | PostScript 名，与 `suffix` 拼接作为字体唯一标识 |
 | `Sha256` | 字体文件 SHA256 |
 | `fontType` | 分类：宋体 / 仿宋 / 黑体 / 圆体 / 楷体 / 手写 |
@@ -224,7 +225,7 @@ mobanreader://fontrepo?url=https%3A%2F%2Fraw.githubusercontent.com%2FJason-wam%2
 | `hasTraditionalGlyphs` | 是否含繁体字形（1/0） |
 | `license` | 授权说明（OFL / 公有领域 / 免费商用等） |
 
-相对路径规则：`url`、`previewImageUrl` 均相对于 `font_index.json` 所在目录解析。
+相对路径规则：`url`、`previewImageUrl`、`iconUrl` 均相对于 `font_index.json` 所在目录解析。
 
 ## 字体来源
 
@@ -262,6 +263,7 @@ mobanreader://fontrepo?url=https%3A%2F%2Fraw.githubusercontent.com%2FJason-wam%2
 ReadFonts/
 ├─ font_index.json   # 字体索引（App / Web 读取）
 ├─ index.html        # 一键导入落地页（GitHub Pages）
-├─ preview/          # 字体预览图（png / svg）
+├─ icon/             # 字体仓库方形字形图标（svg，透明底单色）
+├─ preview/          # 字体名称预览图（png / svg）
 └─ zip/              # 字体压缩包（ttf / otf）
 ```

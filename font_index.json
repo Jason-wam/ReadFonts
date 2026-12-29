@@ -20,7 +20,8 @@
       "index": 1,
       "singleTypeIndex": 1,
       "largeScreenIndex": 1,
-      "largeScreenSingleTypeIndex": 1
+      "largeScreenSingleTypeIndex": 1,
+      "iconUrl": "icon/icon_free_sourcehanserifsc_regular.svg"
     },
     {
       "font": "SourceHanSerifSC-Bold",
@@ -42,7 +43,8 @@
       "index": 2,
       "singleTypeIndex": 2,
       "largeScreenIndex": 2,
-      "largeScreenSingleTypeIndex": 2
+      "largeScreenSingleTypeIndex": 2,
+      "iconUrl": "icon/icon_free_sourcehanserifsc_bold.svg"
     },
     {
       "font": "syst",
@@ -65,7 +67,8 @@
       "singleTypeIndex": 3,
       "largeScreenIndex": 3,
       "largeScreenSingleTypeIndex": 3,
-      "license": "OFL"
+      "license": "OFL",
+      "iconUrl": "icon/icon_reader_siyuansongti.svg"
     },
     {
       "font": "KingHwa_OldSong",
@@ -86,7 +89,8 @@
       "largeScreenIndex": 4,
       "largeScreenSingleTypeIndex": 4,
       "hasTraditionalGlyphs": 1,
-      "license": "免费商用（作者声明）"
+      "license": "免费商用（作者声明）",
+      "iconUrl": "icon/icon_reader_jinghualaosongti.svg"
     },
     {
       "font": "SourceHanSerifCNforDisplay",
@@ -108,7 +112,8 @@
       "fontTypeIndex": 1,
       "singleTypeIndex": 5,
       "largeScreenIndex": 5,
-      "largeScreenSingleTypeIndex": 5
+      "largeScreenSingleTypeIndex": 5,
+      "iconUrl": "icon/icon_free_sourcehanserifcnfordisplay.svg"
     },
     {
       "font": "Huiwen-mincho",
@@ -130,7 +135,8 @@
       "fontTypeIndex": 1,
       "singleTypeIndex": 6,
       "largeScreenIndex": 6,
-      "largeScreenSingleTypeIndex": 6
+      "largeScreenSingleTypeIndex": 6,
+      "iconUrl": "icon/icon_free_huiwen_mincho.svg"
     },
     {
       "font": "HanaMinA",
@@ -152,7 +158,8 @@
       "index": 7,
       "singleTypeIndex": 7,
       "largeScreenIndex": 7,
-      "largeScreenSingleTypeIndex": 7
+      "largeScreenSingleTypeIndex": 7,
+      "iconUrl": "icon/icon_free_hanamina.svg"
     },
     {
       "font": "I.Ming-Regular",
@@ -174,7 +181,8 @@
       "index": 8,
       "singleTypeIndex": 8,
       "largeScreenIndex": 8,
-      "largeScreenSingleTypeIndex": 8
+      "largeScreenSingleTypeIndex": 8,
+      "iconUrl": "icon/icon_free_i_ming_regular.svg"
     },
     {
       "font": "GenYoMinTW-Regular-TTF",
@@ -196,7 +204,8 @@
       "index": 9,
       "singleTypeIndex": 9,
       "largeScreenIndex": 9,
-      "largeScreenSingleTypeIndex": 9
+      "largeScreenSingleTypeIndex": 9,
+      "iconUrl": "icon/icon_free_genyomintw_regular_ttf.svg"
     },
     {
       "font": "GenRyuMinTW-Regular-TTF",
@@ -218,7 +227,8 @@
       "index": 10,
       "singleTypeIndex": 10,
       "largeScreenIndex": 10,
-      "largeScreenSingleTypeIndex": 10
+      "largeScreenSingleTypeIndex": 10,
+      "iconUrl": "icon/icon_free_genryumintw_regular_ttf.svg"
     },
     {
       "font": "GenWanMinTW-Regular-TTF",
@@ -240,7 +250,8 @@
       "index": 11,
       "singleTypeIndex": 11,
       "largeScreenIndex": 11,
-      "largeScreenSingleTypeIndex": 11
+      "largeScreenSingleTypeIndex": 11,
+      "iconUrl": "icon/icon_free_genwanmintw_regular_ttf.svg"
     },
     {
       "font": "Genkaimincho",
@@ -262,7 +273,8 @@
       "index": 12,
       "singleTypeIndex": 12,
       "largeScreenIndex": 12,
-      "largeScreenSingleTypeIndex": 12
+      "largeScreenSingleTypeIndex": 12,
+      "iconUrl": "icon/icon_free_genkaimincho.svg"
     },
     {
       "font": "cwTeXMing",
@@ -284,7 +296,8 @@
       "index": 13,
       "singleTypeIndex": 13,
       "largeScreenIndex": 13,
-      "largeScreenSingleTypeIndex": 13
+      "largeScreenSingleTypeIndex": 13,
+      "iconUrl": "icon/icon_free_cwtexming.svg"
     },
     {
       "font": "TW-Sung-98_1",
@@ -306,7 +319,8 @@
       "index": 14,
       "singleTypeIndex": 14,
       "largeScreenIndex": 14,
-      "largeScreenSingleTypeIndex": 14
+      "largeScreenSingleTypeIndex": 14,
+      "iconUrl": "icon/icon_free_tw_sung_98_1.svg"
     },
     {
       "font": "FanWunMing-Regular",
@@ -328,7 +342,8 @@
       "index": 15,
       "singleTypeIndex": 15,
       "largeScreenIndex": 15,
-      "largeScreenSingleTypeIndex": 15
+      "largeScreenSingleTypeIndex": 15,
+      "iconUrl": "icon/icon_free_fanwunming_regular.svg"
     },
     {
       "font": "MaoKenFengYaSong",
@@ -350,7 +365,8 @@
       "index": 16,
       "singleTypeIndex": 16,
       "largeScreenIndex": 16,
-      "largeScreenSingleTypeIndex": 16
+      "largeScreenSingleTypeIndex": 16,
+      "iconUrl": "icon/icon_free_maokenfengyasong.svg"
     },
     {
       "font": "MaokenZhenYaSong",
@@ -372,7 +388,8 @@
       "index": 17,
       "singleTypeIndex": 17,
       "largeScreenIndex": 17,
-      "largeScreenSingleTypeIndex": 17
+      "largeScreenSingleTypeIndex": 17,
+      "iconUrl": "icon/icon_free_maokenzhenyasong.svg"
     },
     {
       "font": "FlyFlowerSong-Regular",
@@ -394,7 +411,8 @@
       "index": 18,
       "singleTypeIndex": 18,
       "largeScreenIndex": 18,
-      "largeScreenSingleTypeIndex": 18
+      "largeScreenSingleTypeIndex": 18,
+      "iconUrl": "icon/icon_free_flyflowersong_regular.svg"
     },
     {
       "font": "FZSSJW--GB1-0",
@@ -416,7 +434,8 @@
       "index": 19,
       "singleTypeIndex": 19,
       "largeScreenIndex": 19,
-      "largeScreenSingleTypeIndex": 19
+      "largeScreenSingleTypeIndex": 19,
+      "iconUrl": "icon/icon_free_fzssjw_gb1_0.svg"
     },
     {
       "font": "Fanmei-Ming",
@@ -438,7 +457,8 @@
       "index": 20,
       "singleTypeIndex": 20,
       "largeScreenIndex": 20,
-      "largeScreenSingleTypeIndex": 20
+      "largeScreenSingleTypeIndex": 20,
+      "iconUrl": "icon/icon_free_fanmeiming_regular.svg"
     },
     {
       "font": "LXGWHeartSerif",
@@ -460,7 +480,8 @@
       "index": 21,
       "singleTypeIndex": 21,
       "largeScreenIndex": 21,
-      "largeScreenSingleTypeIndex": 21
+      "largeScreenSingleTypeIndex": 21,
+      "iconUrl": "icon/icon_free_lxgwheartserif_regular.svg"
     },
     {
       "font": "LXGWHeartSerifCL",
@@ -482,7 +503,8 @@
       "index": 22,
       "singleTypeIndex": 22,
       "largeScreenIndex": 22,
-      "largeScreenSingleTypeIndex": 22
+      "largeScreenSingleTypeIndex": 22,
+      "iconUrl": "icon/icon_free_lxgwheartserifcl_regular.svg"
     },
     {
       "font": "LXGWHeartSerifMN",
@@ -504,7 +526,8 @@
       "index": 23,
       "singleTypeIndex": 23,
       "largeScreenIndex": 23,
-      "largeScreenSingleTypeIndex": 23
+      "largeScreenSingleTypeIndex": 23,
+      "iconUrl": "icon/icon_free_lxgwheartserifmn_regular.svg"
     },
     {
       "font": "LXGWZhiSongCL",
@@ -526,7 +549,8 @@
       "index": 24,
       "singleTypeIndex": 24,
       "largeScreenIndex": 24,
-      "largeScreenSingleTypeIndex": 24
+      "largeScreenSingleTypeIndex": 24,
+      "iconUrl": "icon/icon_free_lxgwzhisongcl_regular.svg"
     },
     {
       "font": "LXGWZhiSongMN",
@@ -548,7 +572,8 @@
       "index": 25,
       "singleTypeIndex": 25,
       "largeScreenIndex": 25,
-      "largeScreenSingleTypeIndex": 25
+      "largeScreenSingleTypeIndex": 25,
+      "iconUrl": "icon/icon_free_lxgwzhisongmn_regular.svg"
     },
     {
       "font": "ZhuqueFangsong-Regular",
@@ -570,7 +595,8 @@
       "fontTypeIndex": 2,
       "singleTypeIndex": 26,
       "largeScreenIndex": 26,
-      "largeScreenSingleTypeIndex": 26
+      "largeScreenSingleTypeIndex": 26,
+      "iconUrl": "icon/icon_free_zhuquefangsong_regular.svg"
     },
     {
       "font": "ChillHuoSong_F_Regular",
@@ -591,7 +617,8 @@
       "largeScreenIndex": 27,
       "largeScreenSingleTypeIndex": 27,
       "hasTraditionalGlyphs": 1,
-      "license": "OFL"
+      "license": "OFL",
+      "iconUrl": "icon/icon_reader_hanchanhuosongti.svg"
     },
     {
       "font": "FZFSJW--GB1-0",
@@ -613,7 +640,8 @@
       "index": 28,
       "singleTypeIndex": 28,
       "largeScreenIndex": 28,
-      "largeScreenSingleTypeIndex": 28
+      "largeScreenSingleTypeIndex": 28,
+      "iconUrl": "icon/icon_free_fzfsjw_gb1_0.svg"
     },
     {
       "font": "syht",
@@ -634,7 +662,8 @@
       "largeScreenIndex": 29,
       "largeScreenSingleTypeIndex": 29,
       "hasTraditionalGlyphs": 1,
-      "license": "OFL"
+      "license": "OFL",
+      "iconUrl": "icon/icon_reader_siyuanheiti.svg"
     },
     {
       "font": "MiSans-Regular",
@@ -656,7 +685,8 @@
       "index": 30,
       "singleTypeIndex": 30,
       "largeScreenIndex": 30,
-      "largeScreenSingleTypeIndex": 30
+      "largeScreenSingleTypeIndex": 30,
+      "iconUrl": "icon/icon_free_misans_regular.svg"
     },
     {
       "font": "MiSans-Bold",
@@ -678,7 +708,8 @@
       "index": 31,
       "singleTypeIndex": 31,
       "largeScreenIndex": 31,
-      "largeScreenSingleTypeIndex": 31
+      "largeScreenSingleTypeIndex": 31,
+      "iconUrl": "icon/icon_free_misans_bold.svg"
     },
     {
       "font": "AlibabaPuHuiTi-Regular",
@@ -700,7 +731,8 @@
       "index": 32,
       "singleTypeIndex": 32,
       "largeScreenIndex": 32,
-      "largeScreenSingleTypeIndex": 32
+      "largeScreenSingleTypeIndex": 32,
+      "iconUrl": "icon/icon_free_alibabapuhuiti_regular.svg"
     },
     {
       "font": "AlibabaPuHuiTi-Bold",
@@ -722,7 +754,8 @@
       "index": 33,
       "singleTypeIndex": 33,
       "largeScreenIndex": 33,
-      "largeScreenSingleTypeIndex": 33
+      "largeScreenSingleTypeIndex": 33,
+      "iconUrl": "icon/icon_free_alibabapuhuiti_bold.svg"
     },
     {
       "font": "OPPOSans-R",
@@ -744,7 +777,8 @@
       "index": 34,
       "singleTypeIndex": 34,
       "largeScreenIndex": 34,
-      "largeScreenSingleTypeIndex": 34
+      "largeScreenSingleTypeIndex": 34,
+      "iconUrl": "icon/icon_free_opposans_r.svg"
     },
     {
       "font": "OPPOSans-B",
@@ -766,7 +800,8 @@
       "index": 35,
       "singleTypeIndex": 35,
       "largeScreenIndex": 35,
-      "largeScreenSingleTypeIndex": 35
+      "largeScreenSingleTypeIndex": 35,
+      "iconUrl": "icon/icon_free_opposans_b.svg"
     },
     {
       "font": "GlowSansSC-Normal-Regular",
@@ -788,7 +823,8 @@
       "index": 36,
       "singleTypeIndex": 36,
       "largeScreenIndex": 36,
-      "largeScreenSingleTypeIndex": 36
+      "largeScreenSingleTypeIndex": 36,
+      "iconUrl": "icon/icon_free_glowsanssc_normal_regular.svg"
     },
     {
       "font": "TaipeiSansTCBeta-Regular",
@@ -810,7 +846,8 @@
       "index": 37,
       "singleTypeIndex": 37,
       "largeScreenIndex": 37,
-      "largeScreenSingleTypeIndex": 37
+      "largeScreenSingleTypeIndex": 37,
+      "iconUrl": "icon/icon_free_taipeisanstcbeta_regular.svg"
     },
     {
       "font": "GenSekiGothicTW-Regular-TTF",
@@ -832,7 +869,8 @@
       "index": 38,
       "singleTypeIndex": 38,
       "largeScreenIndex": 38,
-      "largeScreenSingleTypeIndex": 38
+      "largeScreenSingleTypeIndex": 38,
+      "iconUrl": "icon/icon_free_gensekigothictw_regular_ttf.svg"
     },
     {
       "font": "LXGWClearGothic",
@@ -854,7 +892,8 @@
       "index": 39,
       "singleTypeIndex": 39,
       "largeScreenIndex": 39,
-      "largeScreenSingleTypeIndex": 39
+      "largeScreenSingleTypeIndex": 39,
+      "iconUrl": "icon/icon_free_lxgwcleargothic.svg"
     },
     {
       "font": "LXGWNewClearGothic-Regular",
@@ -876,7 +915,8 @@
       "index": 40,
       "singleTypeIndex": 40,
       "largeScreenIndex": 40,
-      "largeScreenSingleTypeIndex": 40
+      "largeScreenSingleTypeIndex": 40,
+      "iconUrl": "icon/icon_free_lxgwnewcleargothic_regular.svg"
     },
     {
       "font": "LXGWFasmartGothic",
@@ -898,7 +938,8 @@
       "index": 41,
       "singleTypeIndex": 41,
       "largeScreenIndex": 41,
-      "largeScreenSingleTypeIndex": 41
+      "largeScreenSingleTypeIndex": 41,
+      "iconUrl": "icon/icon_free_lxgwfasmartgothic.svg"
     },
     {
       "font": "LXGW975GothicSC-400W",
@@ -920,7 +961,8 @@
       "index": 42,
       "singleTypeIndex": 42,
       "largeScreenIndex": 42,
-      "largeScreenSingleTypeIndex": 42
+      "largeScreenSingleTypeIndex": 42,
+      "iconUrl": "icon/icon_free_lxgw975gothicsc_400w.svg"
     },
     {
       "font": "LXGW975HazyGoSC-400W",
@@ -942,7 +984,8 @@
       "index": 43,
       "singleTypeIndex": 43,
       "largeScreenIndex": 43,
-      "largeScreenSingleTypeIndex": 43
+      "largeScreenSingleTypeIndex": 43,
+      "iconUrl": "icon/icon_free_lxgw975hazygosc_400w.svg"
     },
     {
       "font": "LXGWMarkerGothic",
@@ -964,7 +1007,8 @@
       "index": 44,
       "singleTypeIndex": 44,
       "largeScreenIndex": 44,
-      "largeScreenSingleTypeIndex": 44
+      "largeScreenSingleTypeIndex": 44,
+      "iconUrl": "icon/icon_free_lxgwmarkergothic.svg"
     },
     {
       "font": "SweiShearSansCJKsc-Regular",
@@ -986,7 +1030,8 @@
       "index": 45,
       "singleTypeIndex": 45,
       "largeScreenIndex": 45,
-      "largeScreenSingleTypeIndex": 45
+      "largeScreenSingleTypeIndex": 45,
+      "iconUrl": "icon/icon_free_sweishearsanscjksc_regular.svg"
     },
     {
       "font": "YRDZST-Regular",
@@ -1008,7 +1053,8 @@
       "index": 46,
       "singleTypeIndex": 46,
       "largeScreenIndex": 46,
-      "largeScreenSingleTypeIndex": 46
+      "largeScreenSingleTypeIndex": 46,
+      "iconUrl": "icon/icon_free_yrdzst_regular.svg"
     },
     {
       "font": "SJsuqian-Regular",
@@ -1030,7 +1076,8 @@
       "index": 47,
       "singleTypeIndex": 47,
       "largeScreenIndex": 47,
-      "largeScreenSingleTypeIndex": 47
+      "largeScreenSingleTypeIndex": 47,
+      "iconUrl": "icon/icon_free_sjsuqian_regular.svg"
     },
     {
       "font": "FZHTJW--GB1-0",
@@ -1052,7 +1099,8 @@
       "index": 48,
       "singleTypeIndex": 48,
       "largeScreenIndex": 48,
-      "largeScreenSingleTypeIndex": 48
+      "largeScreenSingleTypeIndex": 48,
+      "iconUrl": "icon/icon_free_fzhtjw_gb1_0.svg"
     },
     {
       "font": "HuoXingWenHei-Regular",
@@ -1074,7 +1122,8 @@
       "index": 49,
       "singleTypeIndex": 49,
       "largeScreenIndex": 49,
-      "largeScreenSingleTypeIndex": 49
+      "largeScreenSingleTypeIndex": 49,
+      "iconUrl": "icon/icon_free_huoxingwenhei_regular.svg"
     },
     {
       "font": "Fanmei-Hei",
@@ -1096,7 +1145,8 @@
       "index": 50,
       "singleTypeIndex": 50,
       "largeScreenIndex": 50,
-      "largeScreenSingleTypeIndex": 50
+      "largeScreenSingleTypeIndex": 50,
+      "iconUrl": "icon/icon_free_fanmeihei_regular.svg"
     },
     {
       "font": "TsangerYuYangT-W01",
@@ -1118,7 +1168,8 @@
       "index": 51,
       "singleTypeIndex": 51,
       "largeScreenIndex": 51,
-      "largeScreenSingleTypeIndex": 51
+      "largeScreenSingleTypeIndex": 51,
+      "iconUrl": "icon/icon_free_cangeryuyangti_w01_regular.svg"
     },
     {
       "font": "TsangerYuYangT-W02",
@@ -1140,7 +1191,8 @@
       "index": 52,
       "singleTypeIndex": 52,
       "largeScreenIndex": 52,
-      "largeScreenSingleTypeIndex": 52
+      "largeScreenSingleTypeIndex": 52,
+      "iconUrl": "icon/icon_free_cangeryuyangti_w02_regular.svg"
     },
     {
       "font": "TsangerYuYangT-W03",
@@ -1162,7 +1214,8 @@
       "index": 53,
       "singleTypeIndex": 53,
       "largeScreenIndex": 53,
-      "largeScreenSingleTypeIndex": 53
+      "largeScreenSingleTypeIndex": 53,
+      "iconUrl": "icon/icon_free_cangeryuyangti_w03_regular.svg"
     },
     {
       "font": "TsangerYuYangT-W04",
@@ -1184,7 +1237,8 @@
       "index": 54,
       "singleTypeIndex": 54,
       "largeScreenIndex": 54,
-      "largeScreenSingleTypeIndex": 54
+      "largeScreenSingleTypeIndex": 54,
+      "iconUrl": "icon/icon_free_cangeryuyangti_w04_regular.svg"
     },
     {
       "font": "TsangerYuYangT-W05",
@@ -1206,7 +1260,8 @@
       "index": 55,
       "singleTypeIndex": 55,
       "largeScreenIndex": 55,
-      "largeScreenSingleTypeIndex": 55
+      "largeScreenSingleTypeIndex": 55,
+      "iconUrl": "icon/icon_free_cangeryuyangti_w05_regular.svg"
     },
     {
       "font": "HowsenLiuFangrun-Regular",
@@ -1228,7 +1283,8 @@
       "index": 56,
       "singleTypeIndex": 56,
       "largeScreenIndex": 56,
-      "largeScreenSingleTypeIndex": 56
+      "largeScreenSingleTypeIndex": 56,
+      "iconUrl": "icon/icon_free_howsenliufangrun_regular.svg"
     },
     {
       "font": "jiangchengyuanti400W",
@@ -1250,7 +1306,8 @@
       "index": 57,
       "singleTypeIndex": 57,
       "largeScreenIndex": 57,
-      "largeScreenSingleTypeIndex": 57
+      "largeScreenSingleTypeIndex": 57,
+      "iconUrl": "icon/icon_free_jiangchengyuanti400w.svg"
     },
     {
       "font": "975MaruSC-Regular",
@@ -1272,7 +1329,8 @@
       "index": 58,
       "singleTypeIndex": 58,
       "largeScreenIndex": 58,
-      "largeScreenSingleTypeIndex": 58
+      "largeScreenSingleTypeIndex": 58,
+      "iconUrl": "icon/icon_free_975marusc_regular.svg"
     },
     {
       "font": "GenSenMaruGothicTW-Regular-TTF",
@@ -1294,7 +1352,8 @@
       "index": 59,
       "singleTypeIndex": 59,
       "largeScreenIndex": 59,
-      "largeScreenSingleTypeIndex": 59
+      "largeScreenSingleTypeIndex": 59,
+      "iconUrl": "icon/icon_free_gensenmarugothictw_regular_ttf.svg"
     },
     {
       "font": "MaoKenTangYuan-beta",
@@ -1316,7 +1375,8 @@
       "index": 60,
       "singleTypeIndex": 60,
       "largeScreenIndex": 60,
-      "largeScreenSingleTypeIndex": 60
+      "largeScreenSingleTypeIndex": 60,
+      "iconUrl": "icon/icon_free_maokentangyuan_beta.svg"
     },
     {
       "font": "MotoyaLMaru-W3-90ms-RKSJ-H",
@@ -1338,7 +1398,8 @@
       "index": 61,
       "singleTypeIndex": 61,
       "largeScreenIndex": 61,
-      "largeScreenSingleTypeIndex": 61
+      "largeScreenSingleTypeIndex": 61,
+      "iconUrl": "icon/icon_free_motoyalmaru_w3_90ms_rksj_h.svg"
     },
     {
       "font": "KingnamMaiyuanBeta",
@@ -1360,7 +1421,8 @@
       "index": 62,
       "singleTypeIndex": 62,
       "largeScreenIndex": 62,
-      "largeScreenSingleTypeIndex": 62
+      "largeScreenSingleTypeIndex": 62,
+      "iconUrl": "icon/icon_free_kingnammaiyuanbeta.svg"
     },
     {
       "font": "KurewaGothicCjkTc-Regular",
@@ -1382,7 +1444,8 @@
       "index": 63,
       "singleTypeIndex": 63,
       "largeScreenIndex": 63,
-      "largeScreenSingleTypeIndex": 63
+      "largeScreenSingleTypeIndex": 63,
+      "iconUrl": "icon/icon_free_kurewagothiccjktc_regular.svg"
     },
     {
       "font": "jf-openhuninn-1.0",
@@ -1404,7 +1467,8 @@
       "index": 64,
       "singleTypeIndex": 64,
       "largeScreenIndex": 64,
-      "largeScreenSingleTypeIndex": 64
+      "largeScreenSingleTypeIndex": 64,
+      "iconUrl": "icon/icon_free_jf_openhuninn_1_0.svg"
     },
     {
       "font": "LXGWWenKai-Regular",
@@ -1426,7 +1490,8 @@
       "index": 65,
       "singleTypeIndex": 65,
       "largeScreenIndex": 65,
-      "largeScreenSingleTypeIndex": 65
+      "largeScreenSingleTypeIndex": 65,
+      "iconUrl": "icon/icon_free_lxgwwenkai_regular.svg"
     },
     {
       "font": "LXGWWenKai-Bold",
@@ -1448,7 +1513,8 @@
       "index": 66,
       "singleTypeIndex": 66,
       "largeScreenIndex": 66,
-      "largeScreenSingleTypeIndex": 66
+      "largeScreenSingleTypeIndex": 66,
+      "iconUrl": "icon/icon_free_lxgwwenkai_bold.svg"
     },
     {
       "font": "xwwk",
@@ -1469,7 +1535,8 @@
       "largeScreenIndex": 67,
       "largeScreenSingleTypeIndex": 67,
       "hasTraditionalGlyphs": 1,
-      "license": "OFL"
+      "license": "OFL",
+      "iconUrl": "icon/icon_reader_xiawuwenkai.svg"
     },
     {
       "font": "LXGW-Bright-Regular",
@@ -1491,7 +1558,8 @@
       "fontTypeIndex": 5,
       "singleTypeIndex": 68,
       "largeScreenIndex": 68,
-      "largeScreenSingleTypeIndex": 68
+      "largeScreenSingleTypeIndex": 68,
+      "iconUrl": "icon/icon_free_lxgw_bright_regular.svg"
     },
     {
       "font": "LXGW-Bright-Medium",
@@ -1513,7 +1581,8 @@
       "fontTypeIndex": 5,
       "singleTypeIndex": 69,
       "largeScreenIndex": 69,
-      "largeScreenSingleTypeIndex": 69
+      "largeScreenSingleTypeIndex": 69,
+      "iconUrl": "icon/icon_free_lxgw_bright_medium.svg"
     },
     {
       "font": "MoonStarsKai-Regular",
@@ -1535,7 +1604,8 @@
       "fontTypeIndex": 5,
       "singleTypeIndex": 70,
       "largeScreenIndex": 70,
-      "largeScreenSingleTypeIndex": 70
+      "largeScreenSingleTypeIndex": 70,
+      "iconUrl": "icon/icon_free_moonstarskai_regular.svg"
     },
     {
       "font": "MoonStarsKai-Bold",
@@ -1557,7 +1627,8 @@
       "fontTypeIndex": 5,
       "singleTypeIndex": 71,
       "largeScreenIndex": 71,
-      "largeScreenSingleTypeIndex": 71
+      "largeScreenSingleTypeIndex": 71,
+      "iconUrl": "icon/icon_free_moonstarskai_bold.svg"
     },
     {
       "font": "XuandongKaishu",
@@ -1579,7 +1650,8 @@
       "fontTypeIndex": 5,
       "singleTypeIndex": 72,
       "largeScreenIndex": 72,
-      "largeScreenSingleTypeIndex": 72
+      "largeScreenSingleTypeIndex": 72,
+      "iconUrl": "icon/icon_free_xuandongkaishu.svg"
     },
     {
       "font": "Yozai-Regular",
@@ -1601,7 +1673,8 @@
       "fontTypeIndex": 5,
       "singleTypeIndex": 73,
       "largeScreenIndex": 73,
-      "largeScreenSingleTypeIndex": 73
+      "largeScreenSingleTypeIndex": 73,
+      "iconUrl": "icon/icon_free_yozai_regular.svg"
     },
     {
       "font": "Yozai-Medium",
@@ -1623,7 +1696,8 @@
       "fontTypeIndex": 5,
       "singleTypeIndex": 74,
       "largeScreenIndex": 74,
-      "largeScreenSingleTypeIndex": 74
+      "largeScreenSingleTypeIndex": 74,
+      "iconUrl": "icon/icon_free_yozai_medium.svg"
     },
     {
       "font": "ChillKai",
@@ -1643,7 +1717,8 @@
       "singleTypeIndex": 75,
       "largeScreenIndex": 75,
       "largeScreenSingleTypeIndex": 75,
-      "license": "政府开放资料授权"
+      "license": "政府开放资料授权",
+      "iconUrl": "icon/icon_reader_hanchanzhengkaiti.svg"
     },
     {
       "font": "HuiwenZhengkai-Regular",
@@ -1663,7 +1738,8 @@
       "singleTypeIndex": 76,
       "largeScreenIndex": 76,
       "largeScreenSingleTypeIndex": 76,
-      "license": "免费商用（作者声明）"
+      "license": "免费商用（作者声明）",
+      "iconUrl": "icon/icon_reader_huiwenzhengkai.svg"
     },
     {
       "font": "TW-Kai",
@@ -1685,7 +1761,8 @@
       "index": 77,
       "singleTypeIndex": 77,
       "largeScreenIndex": 77,
-      "largeScreenSingleTypeIndex": 77
+      "largeScreenSingleTypeIndex": 77,
+      "iconUrl": "icon/icon_free_tw_kai.svg"
     },
     {
       "font": "TW-MOE-Std-Kai",
@@ -1707,7 +1784,8 @@
       "index": 78,
       "singleTypeIndex": 78,
       "largeScreenIndex": 78,
-      "largeScreenSingleTypeIndex": 78
+      "largeScreenSingleTypeIndex": 78,
+      "iconUrl": "icon/icon_free_tw_moe_std_kai.svg"
     },
     {
       "font": "Free HK Kai 4700",
@@ -1729,7 +1807,8 @@
       "index": 79,
       "singleTypeIndex": 79,
       "largeScreenIndex": 79,
-      "largeScreenSingleTypeIndex": 79
+      "largeScreenSingleTypeIndex": 79,
+      "iconUrl": "icon/icon_free_free_hk_kai_4700.svg"
     },
     {
       "font": "FengKai-Regular",
@@ -1751,7 +1830,8 @@
       "index": 80,
       "singleTypeIndex": 80,
       "largeScreenIndex": 80,
-      "largeScreenSingleTypeIndex": 80
+      "largeScreenSingleTypeIndex": 80,
+      "iconUrl": "icon/icon_free_fengkai_regular.svg"
     },
     {
       "font": "Slidexiaxing-Regular",
@@ -1773,7 +1853,8 @@
       "index": 81,
       "singleTypeIndex": 81,
       "largeScreenIndex": 81,
-      "largeScreenSingleTypeIndex": 81
+      "largeScreenSingleTypeIndex": 81,
+      "iconUrl": "icon/icon_free_slidexiaxing_regular.svg"
     },
     {
       "font": "Slidechunfeng-Regular",
@@ -1795,7 +1876,8 @@
       "index": 82,
       "singleTypeIndex": 82,
       "largeScreenIndex": 82,
-      "largeScreenSingleTypeIndex": 82
+      "largeScreenSingleTypeIndex": 82,
+      "iconUrl": "icon/icon_free_slidechunfeng_regular.svg"
     },
     {
       "font": "Slideqiuhong-Regular",
@@ -1817,7 +1899,8 @@
       "index": 83,
       "singleTypeIndex": 83,
       "largeScreenIndex": 83,
-      "largeScreenSingleTypeIndex": 83
+      "largeScreenSingleTypeIndex": 83,
+      "iconUrl": "icon/icon_free_slideqiuhong_regular.svg"
     },
     {
       "font": "slideyouran-Regular",
@@ -1839,7 +1922,8 @@
       "index": 84,
       "singleTypeIndex": 84,
       "largeScreenIndex": 84,
-      "largeScreenSingleTypeIndex": 84
+      "largeScreenSingleTypeIndex": 84,
+      "iconUrl": "icon/icon_free_slideyouran_regular.svg"
     },
     {
       "font": "SJxingkai-C-Regular",
@@ -1861,7 +1945,8 @@
       "index": 85,
       "singleTypeIndex": 85,
       "largeScreenIndex": 85,
-      "largeScreenSingleTypeIndex": 85
+      "largeScreenSingleTypeIndex": 85,
+      "iconUrl": "icon/icon_free_sjxingkai_c_regular.svg"
     },
     {
       "font": "qiandoKôwS",
@@ -1883,7 +1968,8 @@
       "index": 86,
       "singleTypeIndex": 86,
       "largeScreenIndex": 86,
-      "largeScreenSingleTypeIndex": 86
+      "largeScreenSingleTypeIndex": 86,
+      "iconUrl": "icon/icon_free_qiandok_ws.svg"
     },
     {
       "font": "ToneOZ-Pinyin-WenKai-Regular",
@@ -1905,7 +1991,8 @@
       "index": 87,
       "singleTypeIndex": 87,
       "largeScreenIndex": 87,
-      "largeScreenSingleTypeIndex": 87
+      "largeScreenSingleTypeIndex": 87,
+      "iconUrl": "icon/icon_free_toneoz_pinyin_wenkai_regular.svg"
     },
     {
       "font": "FZKTJW--GB1-0",
@@ -1927,7 +2014,8 @@
       "index": 88,
       "singleTypeIndex": 88,
       "largeScreenIndex": 88,
-      "largeScreenSingleTypeIndex": 88
+      "largeScreenSingleTypeIndex": 88,
+      "iconUrl": "icon/icon_free_fzktjw_gb1_0.svg"
     },
     {
       "font": "LXGWZhenKaiSlabGB-Regular",
@@ -1949,7 +2037,8 @@
       "index": 89,
       "singleTypeIndex": 89,
       "largeScreenIndex": 89,
-      "largeScreenSingleTypeIndex": 89
+      "largeScreenSingleTypeIndex": 89,
+      "iconUrl": "icon/icon_free_lxgwzhenkaishlabgb_regular.svg"
     },
     {
       "font": "PengliWenKai-Regular",
@@ -1971,7 +2060,8 @@
       "index": 90,
       "singleTypeIndex": 90,
       "largeScreenIndex": 90,
-      "largeScreenSingleTypeIndex": 90
+      "largeScreenSingleTypeIndex": 90,
+      "iconUrl": "icon/icon_free_pengliwenkai_regular.svg"
     },
     {
       "font": "FusionKaiJ-Regular",
@@ -1993,7 +2083,8 @@
       "index": 91,
       "singleTypeIndex": 91,
       "largeScreenIndex": 91,
-      "largeScreenSingleTypeIndex": 91
+      "largeScreenSingleTypeIndex": 91,
+      "iconUrl": "icon/icon_free_fusionkaij_regular.svg"
     },
     {
       "font": "FusionKaiT-Regular",
@@ -2015,7 +2106,8 @@
       "index": 92,
       "singleTypeIndex": 92,
       "largeScreenIndex": 92,
-      "largeScreenSingleTypeIndex": 92
+      "largeScreenSingleTypeIndex": 92,
+      "iconUrl": "icon/icon_free_fusionkait_regular.svg"
     },
     {
       "font": "GuanGeKai-Regular",
@@ -2037,7 +2129,8 @@
       "index": 93,
       "singleTypeIndex": 93,
       "largeScreenIndex": 93,
-      "largeScreenSingleTypeIndex": 93
+      "largeScreenSingleTypeIndex": 93,
+      "iconUrl": "icon/icon_free_guangekai_regular.svg"
     },
     {
       "font": "XiaolaiSC",
@@ -2059,7 +2152,8 @@
       "fontTypeIndex": 6,
       "singleTypeIndex": 94,
       "largeScreenIndex": 94,
-      "largeScreenSingleTypeIndex": 94
+      "largeScreenSingleTypeIndex": 94,
+      "iconUrl": "icon/icon_free_xiaolaisc.svg"
     },
     {
       "font": "JasonWriting1",
@@ -2081,7 +2175,8 @@
       "index": 95,
       "singleTypeIndex": 95,
       "largeScreenIndex": 95,
-      "largeScreenSingleTypeIndex": 95
+      "largeScreenSingleTypeIndex": 95,
+      "iconUrl": "icon/icon_free_jasonwriting1.svg"
     },
     {
       "font": "JasonWriting2",
@@ -2103,7 +2198,8 @@
       "index": 96,
       "singleTypeIndex": 96,
       "largeScreenIndex": 96,
-      "largeScreenSingleTypeIndex": 96
+      "largeScreenSingleTypeIndex": 96,
+      "iconUrl": "icon/icon_free_jasonwriting2.svg"
     },
     {
       "font": "JasonHandwriting3",
@@ -2125,7 +2221,8 @@
       "index": 97,
       "singleTypeIndex": 97,
       "largeScreenIndex": 97,
-      "largeScreenSingleTypeIndex": 97
+      "largeScreenSingleTypeIndex": 97,
+      "iconUrl": "icon/icon_free_jasonhandwriting3.svg"
     },
     {
       "font": "JasonHandwriting4-Regular",
@@ -2147,7 +2244,8 @@
       "index": 98,
       "singleTypeIndex": 98,
       "largeScreenIndex": 98,
-      "largeScreenSingleTypeIndex": 98
+      "largeScreenSingleTypeIndex": 98,
+      "iconUrl": "icon/icon_free_jasonhandwriting4_regular.svg"
     },
     {
       "font": "JasonHandwriting5-Regular",
@@ -2169,7 +2267,8 @@
       "index": 99,
       "singleTypeIndex": 99,
       "largeScreenIndex": 99,
-      "largeScreenSingleTypeIndex": 99
+      "largeScreenSingleTypeIndex": 99,
+      "iconUrl": "icon/icon_free_jasonhandwriting5_regular.svg"
     },
     {
       "font": "Muyao-Softbrush",
@@ -2191,7 +2290,8 @@
       "index": 100,
       "singleTypeIndex": 100,
       "largeScreenIndex": 100,
-      "largeScreenSingleTypeIndex": 100
+      "largeScreenSingleTypeIndex": 100,
+      "iconUrl": "icon/icon_free_muyao_softbrush.svg"
     },
     {
       "font": "MuyaoPleased",
@@ -2213,7 +2313,8 @@
       "index": 101,
       "singleTypeIndex": 101,
       "largeScreenIndex": 101,
-      "largeScreenSingleTypeIndex": 101
+      "largeScreenSingleTypeIndex": 101,
+      "iconUrl": "icon/icon_free_muyaopleased.svg"
     },
     {
       "font": "PinRuShouXieTi-Regular",
@@ -2235,7 +2336,8 @@
       "index": 102,
       "singleTypeIndex": 102,
       "largeScreenIndex": 102,
-      "largeScreenSingleTypeIndex": 102
+      "largeScreenSingleTypeIndex": 102,
+      "iconUrl": "icon/icon_free_pinrushouxieti_regular.svg"
     },
     {
       "font": "NaniFont-Regular",
@@ -2257,7 +2359,8 @@
       "index": 103,
       "singleTypeIndex": 103,
       "largeScreenIndex": 103,
-      "largeScreenSingleTypeIndex": 103
+      "largeScreenSingleTypeIndex": 103,
+      "iconUrl": "icon/icon_free_nanifont_regular.svg"
     },
     {
       "font": "Mengshen-Handwritten-SC",
@@ -2279,7 +2382,8 @@
       "index": 104,
       "singleTypeIndex": 104,
       "largeScreenIndex": 104,
-      "largeScreenSingleTypeIndex": 104
+      "largeScreenSingleTypeIndex": 104,
+      "iconUrl": "icon/icon_free_mengshen_handwritten_sc.svg"
     },
     {
       "font": "cjkFontsHandwriting4",
@@ -2301,7 +2405,8 @@
       "index": 105,
       "singleTypeIndex": 105,
       "largeScreenIndex": 105,
-      "largeScreenSingleTypeIndex": 105
+      "largeScreenSingleTypeIndex": 105,
+      "iconUrl": "icon/icon_free_cjkfontshandwriting4.svg"
     },
     {
       "font": "851tegakizatsu",
@@ -2323,7 +2428,8 @@
       "index": 106,
       "singleTypeIndex": 106,
       "largeScreenIndex": 106,
-      "largeScreenSingleTypeIndex": 106
+      "largeScreenSingleTypeIndex": 106,
+      "iconUrl": "icon/icon_free_851tegakizatsu.svg"
     },
     {
       "font": "LianshengLingguangti-Regular",
@@ -2345,7 +2451,8 @@
       "index": 107,
       "singleTypeIndex": 107,
       "largeScreenIndex": 107,
-      "largeScreenSingleTypeIndex": 107
+      "largeScreenSingleTypeIndex": 107,
+      "iconUrl": "icon/icon_free_lianshenglingguangti_regular.svg"
     }
   ]
 }
