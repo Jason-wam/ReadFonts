@@ -197,7 +197,7 @@
             <a class="btn" id="open-app" href="#">在墨伴中打开</a>
             <button class="btn secondary" id="copy-index" type="button">复制索引地址</button>
             <span class="index-url" id="index-url"></span>
-            <p class="hint">按钮无反应时：请确认已安装墨伴 App，或在 App 的「字体仓库设置」中手动粘贴上方索引地址。GitHub 地址会自动走镜像加速。</p>
+            <p class="hint">按钮无反应时：请确认已安装墨伴 App，或在 App 的「字体仓库设置」中手动粘贴上方索引地址。</p>
         </section>
 
         <section class="card">
@@ -214,7 +214,11 @@
 
     <script>
         (function () {
-            var INDEX_URL = 'https://raw.githubusercontent.com/Jason-wam/ReadFonts/master/font_index.json';
+            var JSDMIRROR_BASE = 'https://cdn.jsdmirror.com/gh/Jason-wam/ReadFonts@master/';
+            var REPO_RAW = 'https://raw.githubusercontent.com/Jason-wam/ReadFonts/master/';
+            var DOWNLOAD_PROXY = 'https://ghfast.top/';
+            var JSDMIRROR_MAX_FILE_BYTES = 20 * 1024 * 1024;
+            var INDEX_URL = JSDMIRROR_BASE + 'font_index.json';
             // Android Chrome 对自定义 scheme 限制较多，优先用 intent:// 唤起；其余环境回退到自定义协议
             var DEEP_LINK = /Android/i.test(navigator.userAgent)
                 ? 'intent://fontrepo?url=' + encodeURIComponent(INDEX_URL) +
@@ -257,19 +261,29 @@
                         return;
                     }
                     list.innerHTML = '';
-                    var REPO_RAW = 'https://raw.githubusercontent.com/Jason-wam/ReadFonts/master/';
-                    var DOWNLOAD_PROXY = 'https://ghfast.top/';
+                    var resolveMirrorUrl = function (url) {
+                        if (!url) return '';
+                        if (!/^https?:\/\//i.test(url)) return JSDMIRROR_BASE + url.replace(/^\.?\//, '');
+                        return url.replace(REPO_RAW, JSDMIRROR_BASE);
+                    };
                     items.slice().sort(function (a, b) {
                         return (a.index || 0) - (b.index || 0);
                     }).forEach(function (item) {
                         var card = document.createElement('a');
                         card.className = 'font';
                         var zipUrl = item.url || '';
+                        var zipSize = Number(item.zipSize) || 0;
                         if (zipUrl && !/^https?:\/\//i.test(zipUrl)) {
-                            zipUrl = REPO_RAW + zipUrl.replace(/^\.?\//, '');
+                            var relZip = zipUrl.replace(/^\.?\//, '');
+                            // 文件超过 JSDMirror 单文件上限时走原代理；未知大小也保守回退原代理
+                            zipUrl = (zipSize > 0 && zipSize <= JSDMIRROR_MAX_FILE_BYTES)
+                                ? JSDMIRROR_BASE + relZip
+                                : DOWNLOAD_PROXY + REPO_RAW + relZip;
+                        } else if (zipUrl && zipSize > JSDMIRROR_MAX_FILE_BYTES) {
+                            zipUrl = DOWNLOAD_PROXY + zipUrl;
                         }
                         if (zipUrl) {
-                            card.href = DOWNLOAD_PROXY + zipUrl;
+                            card.href = zipUrl;
                             card.target = '_blank';
                             card.rel = 'noopener noreferrer';
                             card.title = '下载 ' + (item.fontName || item.font || '字体');
@@ -278,7 +292,7 @@
                         var img = document.createElement('img');
                         img.loading = 'lazy';
                         img.alt = item.fontName || '';
-                        img.src = item.previewImageUrl || '';
+                        img.src = resolveMirrorUrl(item.previewImageUrl || '');
                         img.onerror = function () { this.style.visibility = 'hidden'; };
 
                         var name = document.createElement('span');
