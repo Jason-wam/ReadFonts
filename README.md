@@ -1,6 +1,6 @@
 # 墨伴字体仓库
 
-供「墨伴」App 与 Web 阅读页使用的字体索引仓库，收录 107 款开源 / 免费商用中文字体。
+供「墨伴」App 与 Web 阅读页使用的字体索引仓库，收录 112 款开源 / 免费商用中文字体。
 
 > 一键导入：[在墨伴中打开字体仓库](https://jason-wam.github.io/ReadFonts/)（手机端点击后自动把本仓库索引载入 App）
 
@@ -25,7 +25,7 @@
 
 ## 字体索引
 
-按字形风格分组，共 107 款。
+按字形风格分组，共 112 款。
 
 ### 宋体（25 款）
 
@@ -65,7 +65,7 @@
 | 27 | 寒蝉活仿宋 | ttf | 19.2 MB | OFL | [查看](preview/icon_reader_hanchanhuosongti.png) |
 | 28 | 方正仿宋 | ttf | 3.6 MB | 免费商用（方正声明） | [查看](preview/icon_free_fzfsjw_gb1_0.png) |
 
-### 黑体（28 款）
+### 黑体（30 款）
 
 | # | 字体 | 格式 | 解压后大小 | 授权 | 预览 |
 | --- | --- | --- | --- | --- | --- |
@@ -97,6 +97,8 @@
 | 54 | 仓耳渔阳体 W04 | ttf | 1.5 MB | 免费商用（仓耳声明） | [查看](preview/icon_free_cangeryuyangti_w04_regular.png) |
 | 55 | 仓耳渔阳体 W05 | ttf | 1.5 MB | 免费商用（仓耳声明） | [查看](preview/icon_free_cangeryuyangti_w05_regular.png) |
 | 56 | 柳皓升方润黑体 | ttf | 38.3 MB | OFL | [查看](preview/icon_free_howsenliufangrun_regular.png) |
+| 108 | Monu News | ttf | 7.3 MB | OFL | [查看](preview/icon_free_monunews.png) |
+| 109 | 猎人峻黑体 | ttf | 2.3 MB | OFL | [查看](preview/icon_free_hunternarrowcn_heavy.png) |
 
 ### 圆体（8 款）
 
@@ -145,7 +147,7 @@
 | 92 | 缝合楷 T | ttf | 12.8 MB | OFL | [查看](preview/icon_free_fusionkait_regular.png) |
 | 93 | 馆阁楷 | ttf | 15.9 MB | OFL | [查看](preview/icon_free_guangekai_regular.png) |
 
-### 手写（14 款）
+### 手写（16 款）
 
 | # | 字体 | 格式 | 解压后大小 | 授权 | 预览 |
 | --- | --- | --- | --- | --- | --- |
@@ -163,6 +165,14 @@
 | 105 | cjkFonts 手写 4 | ttf | 12.1 MB | 免费商用（作者声明） | [查看](preview/icon_free_cjkfontshandwriting4.png) |
 | 106 | 851 手写杂字体 | ttf | 27.3 MB | 免费商用（作者声明） | [查看](preview/icon_free_851tegakizatsu.png) |
 | 107 | 莲生灵光体 | ttf | 10.6 MB | APL（免费商用） | [查看](preview/icon_free_lianshenglingguangti_regular.png) |
+| 110 | 自由手写体 | ttf | 7.7 MB | 免费商用（作者声明） | [查看](preview/icon_free_ziyoushouxieti_regular.png) |
+| 111 | 清风手书 | ttf | 5.0 MB | 免费商用（作者声明） | [查看](preview/icon_free_qingfengshoushu_regular.png) |
+
+### 等宽（1 款）
+
+| # | 字体 | 格式 | 解压后大小 | 授权 | 预览 |
+| --- | --- | --- | --- | --- | --- |
+| 112 | 爪迹等宽 | ttf | 14.1 MB | APL（免费商用） | [查看](preview/icon_free_clawdmono_regular.png) |
 
 > 序号对应 `font_index.json` 中的 `index` 字段，完整元数据（PostScript 名、SHA256、大小、授权等）见该文件。
 
@@ -217,7 +227,7 @@ mobanreader://fontrepo?url=https%3A%2F%2Fraw.githubusercontent.com%2FJason-wam%2
 | `iconUrl` | 方形字体图标相对路径（`icon/*.svg`，用该字体自身字形渲染的「永」字，客户端字体仓库列表使用） |
 | `postScriptName` | PostScript 名，与 `suffix` 拼接作为字体唯一标识 |
 | `Sha256` | 字体文件 SHA256 |
-| `fontType` | 分类：宋体 / 仿宋 / 黑体 / 圆体 / 楷体 / 手写 |
+| `fontType` | 分类：宋体 / 仿宋 / 黑体 / 圆体 / 楷体 / 手写 / 等宽 |
 | `fontTypeIndex` | 分类排序 |
 | `singleTypeIndex` | 单屏排序 |
 | `largeScreenIndex` | 大屏排序 |
@@ -256,6 +266,10 @@ mobanreader://fontrepo?url=https%3A%2F%2Fraw.githubusercontent.com%2FJason-wam%2
 - **馆阁楷**：SIL OFL 1.1，来源 [wainshine/guangeti](https://github.com/wainshine/guangeti)
 - **莲生灵光体**：Arphic Public License（APL），来源 [kim-wing/liansheng-lingguangti](https://github.com/kim-wing/liansheng-lingguangti)
 - **仓耳渔阳体 W01–W05**：仓耳字库免费商用授权声明（2020-11-11），基于 GB2312-80，来源 [cntrump/tsanger_free_fonts](https://github.com/cntrump/tsanger_free_fonts)
+- **Monu News（典迹新矩）**：SIL OFL 1.1，作者 綿雲飴里（MY1L），来源 [猫啃网](https://www.maoken.com/freefonts/32402.html)
+- **猎人峻黑体**：SIL OFL 1.1，AIGC创意猎人基于思源黑体改造，来源 [100font](https://www.100font.com/thread-1969.htm)
+- **自由手写体 / 清风手书**：作者青橙阳光声明免费商用（允许软件 APP 嵌入，禁止修改、衍生与出售字库），来源 [猫啃网](https://www.maoken.com/)
+- **爪迹等宽（Clawd Mono）**：Arphic Public License（APL），来源 [Carlown/Clawd-Mono](https://github.com/Carlown/Clawd-Mono)
 
 ## 目录结构
 
