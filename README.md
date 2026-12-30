@@ -1,6 +1,6 @@
 # 墨伴字体仓库
 
-供「墨伴」App 与 Web 阅读页使用的字体索引仓库，收录 117 款开源 / 免费商用中文字体。
+供「墨伴」App 与 Web 阅读页使用的字体索引仓库，收录 119 款开源 / 免费商用中文字体。
 
 > 一键导入：[在墨伴中打开字体仓库](https://jason-wam.github.io/ReadFonts/)（手机端点击后自动把本仓库索引载入 App）
 
@@ -25,7 +25,7 @@
 
 ## 字体索引
 
-按字形风格分组，共 117 款。
+按字形风格分组，共 119 款。
 
 ### 宋体（27 款）
 
@@ -172,11 +172,13 @@
 | 110 | 自由手写体 | ttf | 7.7 MB | 免费商用（作者声明） | [查看](preview/icon_free_ziyoushouxieti_regular.png) |
 | 111 | 清风手书 | ttf | 5.0 MB | 免费商用（作者声明） | [查看](preview/icon_free_qingfengshoushu_regular.png) |
 
-### 等宽（1 款）
+### 等宽（3 款）
 
 | # | 字体 | 格式 | 解压后大小 | 授权 | 预览 |
 | --- | --- | --- | --- | --- | --- |
 | 112 | 爪迹等宽 | ttf | 14.1 MB | APL（免费商用） | [查看](preview/icon_free_clawdmono_regular.png) |
+| 118 | Mochi Mono | otf | 8.4 MB | OFL | [查看](preview/icon_free_mochimono_regular.png) |
+| 119 | Mochi Mono Bold | otf | 8.5 MB | OFL | [查看](preview/icon_free_mochimono_bold.png) |
 
 ### 点阵（1 款）
 
@@ -284,6 +286,7 @@ mobanreader://fontrepo?url=https%3A%2F%2Fraw.githubusercontent.com%2FJason-wam%2
 - **寒蝉点阵体 16px（ChillBitmap_16px）**：SIL OFL 1.1（另附 GPL v2+ 字体嵌入例外），作者 Warren2060 / ChillType，基于 Unifont 改造，来源 [Warren2060/ChillBitmap v2.502](https://github.com/Warren2060/ChillBitmap/releases/tag/v2.502)（[gitcode 镜像](https://gitcode.com/gh_mirrors/ch/ChillBitmap)）
 - **文津宋体（WenJin Mincho）**：SIL OFL 1.1，作者 Takushun Wu，基于思源宋体等改造的大字符集宋体，收录第 0 平面（P0）版，来源 [takushun-wu/WenJinMincho](https://github.com/takushun-wu/WenJinMincho)
 - **开放康熙字典体（OFL Kangxi）**：SIL OFL 1.1（不声明保留字体名），清康熙五十五年（1716）内府刊本《康熙字典》扫描字头字体，共 46,960 个字头，来源 [fangquinlan/kangxi-1716](https://github.com/fangquinlan/kangxi-1716)
+- **Mochi Mono / Mochi Mono Bold**：SIL OFL 1.1，基于 Noto Sans Mono CJK SC 圆角化改造，来源 [Euphrosina/mochi-mono v1.000](https://github.com/Euphrosina/mochi-mono/releases/tag/v1.000)
 
 ## 目录结构
 
