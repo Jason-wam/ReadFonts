@@ -292,16 +292,28 @@
                         var img = document.createElement('img');
                         img.loading = 'lazy';
                         img.alt = item.fontName || '';
-                        img.src = resolveMirrorUrl(item.previewImageUrl || '');
-                        var previewFallbackTried = false;
+                        var previewRel = String(item.previewImageUrl || '');
+                        var previewMirror = resolveMirrorUrl(previewRel);
+                        img.src = previewMirror;
+                        var previewTry = 0;
                         img.onerror = function () {
-                            // JSDMirror 偶发 403（如个别 PNG 节点异常）时回退原代理，仍失败才隐藏
-                            if (!previewFallbackTried && item.previewImageUrl) {
-                                previewFallbackTried = true;
-                                var preview = String(item.previewImageUrl);
-                                this.src = /^https?:\/\//i.test(preview)
-                                    ? DOWNLOAD_PROXY + preview
-                                    : DOWNLOAD_PROXY + REPO_RAW + preview.replace(/^\.?\//, '');
+                            // 依次兜底：JSDMirror 重试一次 → GitHub 直连 → ghfast 代理，仍失败才隐藏
+                            if (!previewRel) { this.style.visibility = 'hidden'; return; }
+                            previewTry += 1;
+                            if (previewTry === 1) {
+                                this.src = previewMirror + (previewMirror.indexOf('?') >= 0 ? '&' : '?') + '_r=' + Date.now();
+                                return;
+                            }
+                            if (previewTry === 2) {
+                                this.src = /^https?:\/\//i.test(previewRel)
+                                    ? previewRel
+                                    : REPO_RAW + previewRel.replace(/^\.?\//, '');
+                                return;
+                            }
+                            if (previewTry === 3) {
+                                this.src = /^https?:\/\//i.test(previewRel)
+                                    ? DOWNLOAD_PROXY + previewRel
+                                    : DOWNLOAD_PROXY + REPO_RAW + previewRel.replace(/^\.?\//, '');
                                 return;
                             }
                             this.style.visibility = 'hidden';
