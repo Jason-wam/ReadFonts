@@ -1,6 +1,6 @@
 # 墨伴字体仓库
 
-供「墨伴」App 与 Web 阅读页使用的字体索引仓库，收录 113 款开源 / 免费商用中文字体。
+供「墨伴」App 与 Web 阅读页使用的字体索引仓库，收录 115 款开源 / 免费商用中文字体。
 
 > 一键导入：[在墨伴中打开字体仓库](https://jason-wam.github.io/ReadFonts/)（手机端点击后自动把本仓库索引载入 App）
 
@@ -25,7 +25,7 @@
 
 ## 字体索引
 
-按字形风格分组，共 113 款。
+按字形风格分组，共 115 款。
 
 ### 宋体（25 款）
 
@@ -65,7 +65,7 @@
 | 27 | 寒蝉活仿宋 | ttf | 19.2 MB | OFL | [查看](preview/icon_reader_hanchanhuosongti.png) |
 | 28 | 方正仿宋 | ttf | 3.6 MB | 免费商用（方正声明） | [查看](preview/icon_free_fzfsjw_gb1_0.png) |
 
-### 黑体（30 款）
+### 黑体（32 款）
 
 | # | 字体 | 格式 | 解压后大小 | 授权 | 预览 |
 | --- | --- | --- | --- | --- | --- |
@@ -99,6 +99,8 @@
 | 56 | 柳皓升方润黑体 | ttf | 38.3 MB | OFL | [查看](preview/icon_free_howsenliufangrun_regular.png) |
 | 108 | Monu News | ttf | 7.3 MB | OFL | [查看](preview/icon_free_monunews.png) |
 | 109 | 猎人峻黑体 | ttf | 2.3 MB | OFL | [查看](preview/icon_free_hunternarrowcn_heavy.png) |
+| 114 | 舟汐体 | ttf | 20.6 MB | OFL | [查看](preview/icon_free_boatytide_regular.png) |
+| 115 | 舟汐体 粗体 | ttf | 21.0 MB | OFL | [查看](preview/icon_free_boatytide_bold.png) |
 
 ### 圆体（8 款）
 
@@ -276,6 +278,7 @@ mobanreader://fontrepo?url=https%3A%2F%2Fraw.githubusercontent.com%2FJason-wam%2
 - **猎人峻黑体**：SIL OFL 1.1，AIGC创意猎人基于思源黑体改造，来源 [100font](https://www.100font.com/thread-1969.htm)
 - **自由手写体 / 清风手书**：作者青橙阳光声明免费商用（允许软件 APP 嵌入，禁止修改、衍生与出售字库），来源 [猫啃网](https://www.maoken.com/)
 - **爪迹等宽（Clawd Mono）**：Arphic Public License（APL），来源 [Carlown/Clawd-Mono](https://github.com/Carlown/Clawd-Mono)
+- **舟汐体（Boaty Tide）**：SIL OFL 1.1，基于 Noto Sans CJK SC 改造，来源 [W-Boat/BoatyTideFont](https://github.com/W-Boat/BoatyTideFont)
 - **寒蝉点阵体 16px（ChillBitmap_16px）**：SIL OFL 1.1（另附 GPL v2+ 字体嵌入例外），作者 Warren2060 / ChillType，基于 Unifont 改造，来源 [Warren2060/ChillBitmap v2.502](https://github.com/Warren2060/ChillBitmap/releases/tag/v2.502)（[gitcode 镜像](https://gitcode.com/gh_mirrors/ch/ChillBitmap)）
 
 ## 目录结构
