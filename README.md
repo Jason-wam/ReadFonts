@@ -1,6 +1,6 @@
 # 墨伴字体仓库
 
-供「墨伴」App 与 Web 阅读页使用的字体索引仓库，收录 116 款开源 / 免费商用中文字体。
+供「墨伴」App 与 Web 阅读页使用的字体索引仓库，收录 117 款开源 / 免费商用中文字体。
 
 > 一键导入：[在墨伴中打开字体仓库](https://jason-wam.github.io/ReadFonts/)（手机端点击后自动把本仓库索引载入 App）
 
@@ -25,9 +25,9 @@
 
 ## 字体索引
 
-按字形风格分组，共 116 款。
+按字形风格分组，共 117 款。
 
-### 宋体（26 款）
+### 宋体（27 款）
 
 | # | 字体 | 格式 | 解压后大小 | 授权 | 预览 |
 | --- | --- | --- | --- | --- | --- |
@@ -57,6 +57,7 @@
 | 24 | 霞鹜致宋 CL | ttf | 8.4 MB | IPA（免费商用） | [查看](preview/icon_free_lxgwzhisongcl_regular.png) |
 | 25 | 霞鹜致宋 MN | ttf | 8.4 MB | IPA（免费商用） | [查看](preview/icon_free_lxgwzhisongmn_regular.png) |
 | 116 | 文津宋体 | ttf | 20.8 MB | OFL | [查看](preview/icon_free_wenjinmincho_p0_regular.png) |
+| 117 | 开放康熙字典体 | otf | 51.5 MB | OFL | [查看](preview/icon_free_oflkangxi_regular.png) |
 
 ### 仿宋（3 款）
 
@@ -282,6 +283,7 @@ mobanreader://fontrepo?url=https%3A%2F%2Fraw.githubusercontent.com%2FJason-wam%2
 - **舟汐体（Boaty Tide）**：SIL OFL 1.1，基于 Noto Sans CJK SC 改造，来源 [W-Boat/BoatyTideFont](https://github.com/W-Boat/BoatyTideFont)
 - **寒蝉点阵体 16px（ChillBitmap_16px）**：SIL OFL 1.1（另附 GPL v2+ 字体嵌入例外），作者 Warren2060 / ChillType，基于 Unifont 改造，来源 [Warren2060/ChillBitmap v2.502](https://github.com/Warren2060/ChillBitmap/releases/tag/v2.502)（[gitcode 镜像](https://gitcode.com/gh_mirrors/ch/ChillBitmap)）
 - **文津宋体（WenJin Mincho）**：SIL OFL 1.1，作者 Takushun Wu，基于思源宋体等改造的大字符集宋体，收录第 0 平面（P0）版，来源 [takushun-wu/WenJinMincho](https://github.com/takushun-wu/WenJinMincho)
+- **开放康熙字典体（OFL Kangxi）**：SIL OFL 1.1（不声明保留字体名），清康熙五十五年（1716）内府刊本《康熙字典》扫描字头字体，共 46,960 个字头，来源 [fangquinlan/kangxi-1716](https://github.com/fangquinlan/kangxi-1716)
 
 ## 目录结构
 

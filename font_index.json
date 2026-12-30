@@ -2660,6 +2660,29 @@
       "largeScreenIndex": 116,
       "largeScreenSingleTypeIndex": 116,
       "iconUrl": "icon/icon_free_wenjinmincho_p0_regular.svg"
+    },
+    {
+      "font": "OFLKangxi-Regular",
+      "fontName": "开放康熙字典体",
+      "version": "0.100",
+      "suffix": "otf",
+      "fileSize": 53982068,
+      "url": "zip/OFLKangxi-Regular.zip",
+      "previewImageUrl": "preview/icon_free_oflkangxi_regular.png",
+      "postScriptName": "OFLKangxi-Regular",
+      "baseRegularValue": 1.5,
+      "isRegistered": 1,
+      "Sha256": "5047d6aa932c3c65a7708de1b3e8516ad6f03612f1f4837bf2969ae0dd18d56b",
+      "fontType": "宋体",
+      "hasTraditionalGlyphs": 1,
+      "license": "OFL",
+      "zipSize": 42399632,
+      "fontTypeIndex": 1,
+      "index": 117,
+      "singleTypeIndex": 117,
+      "largeScreenIndex": 117,
+      "largeScreenSingleTypeIndex": 117,
+      "iconUrl": "icon/icon_free_oflkangxi_regular.svg"
     }
   ]
 }
