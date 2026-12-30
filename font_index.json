@@ -2637,6 +2637,29 @@
       "largeScreenIndex": 115,
       "largeScreenSingleTypeIndex": 115,
       "iconUrl": "icon/icon_free_boatytide_bold.svg"
+    },
+    {
+      "font": "WenJinMinchoP0-Regular",
+      "fontName": "文津宋体",
+      "version": "2.101",
+      "suffix": "ttf",
+      "fileSize": 21796432,
+      "url": "zip/WenJinMinchoP0-Regular.zip",
+      "previewImageUrl": "preview/icon_free_wenjinmincho_p0_regular.png",
+      "postScriptName": "WenJinMinchoP0-Regular",
+      "baseRegularValue": 1.5,
+      "isRegistered": 1,
+      "Sha256": "dcfba47ed994c4326bc9e36f2a1d9b6ebf9272a19841b7b50a5a489f259351b9",
+      "fontType": "宋体",
+      "hasTraditionalGlyphs": 1,
+      "license": "OFL",
+      "zipSize": 12683447,
+      "fontTypeIndex": 1,
+      "index": 116,
+      "singleTypeIndex": 116,
+      "largeScreenIndex": 116,
+      "largeScreenSingleTypeIndex": 116,
+      "iconUrl": "icon/icon_free_wenjinmincho_p0_regular.svg"
     }
   ]
 }
